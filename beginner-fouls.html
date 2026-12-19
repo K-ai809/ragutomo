@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ラグビーの反則一覧｜ノックオン、オフサイド、ノットリリースザボール、ハイタックル、コラapsing等の主要な反則を網羅。各反則に「再開方法バッジ（PK/FK/スクラム/ラインアウト）」と「危険度（★1〜3バッジ）」を表示。観戦中の判定確認に最適。">
+  <title>反則一覧と危険度｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link" aria-current="page">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link" aria-current="page">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <span class="hero-badge badge badge-primary">Beginner Guide</span>
+          <h1 id="hero-title" class="hero-title" style="font-size: var(--text-3xl);">反則の種類と危険度を完全攻略</h1>
+          <p class="hero-lead">主要な反則を「危険度★1〜3」と「再開方法バッジ（PK/FK/スクラム等）」付きのカードで一覧化。観戦中に「今の笛、何の反則？」がパッとわかる反則図鑑です。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION TABS (Beginner Guide) ===== -->
+    <nav class="section-tabs" aria-label="初心者向けガイド内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="beginner-rules.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          ルールの基本
+        </a>
+        <a href="beginner-fouls.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          反則一覧と危険度
+        </a>
+        <a href="beginner-parents.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          保護者向けガイド
+        </a>
+      </div>
+    </nav>
+
+    <!-- ===== 編集長の一言 ===== -->
+    <div class="editor-intro" style="margin-top: var(--space-xl);">
+      <div class="editor-intro-badge" aria-hidden="true">ラ</div>
+      <div class="editor-intro-body">
+        <span class="editor-intro-label">EDITOR'S NOTE</span>
+        <span class="editor-intro-name">ラグビー・タン（編集長）</span>
+        <p>観戦で見る反則は、このページの15個で9割を占めます。「危険度」と「再開方法」の2つのバッジだけ押さえれば、レフリーの笛が「あ、今PKだ」と読めるようになります。</p>
+      </div>
+    </div>
+
+    <!-- ===== 目次 ===== -->
+    <nav class="toc-box" role="navigation" aria-label="このページの目次">
+      <h2 class="toc-title">このページの目次 <span>反則図鑑・全15種</span></h2>
+      <ul class="toc-list">
+        <li><a href="#legend-title">バッジの見方（超簡単早見表）</a></li>
+        <li><a href="#handling-title">ハンドリング・パス系の反則</a></li>
+        <li><a href="#offside-title">オフサイド系の反則</a></li>
+        <li><a href="#breakdown-title">ブレイクダウン系の反則</a></li>
+        <li><a href="#dangerous-title">危険なプレー・重大な反則</a></li>
+        <li><a href="#setpiece-foul-title">スクラム・セットピース系の反則</a></li>
+        <li><a href="#summary-title">反則一覧クイックリファレンス（表）</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== 凡例・バッジの見方 ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="legend-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">How to Read</span>
+          <h2 id="legend-title" class="section-title">バッジの見方</h2>
+        </header>
+
+        <div class="guide-card" style="max-width: 720px; margin: 0 auto;">
+          <p class="guide-card__title">バッジをひとことで言うと</p>
+          <p class="guide-card__conclusion">星が増えるほど重い反則。PK＝ゴールも狙える、FK＝ゴール不可、スクラム＝軽いミス。</p>
+          <ul class="guide-card__list">
+            <li><span class="badge-danger-level" data-level="1">★1 低危険</span>　技術的反則 → <span class="badge-restart">スクラム</span>／<span class="badge-restart">フリーキック</span></li>
+            <li><span class="badge-danger-level" data-level="2">★2 中危険</span>　プレー妨害 → <span class="badge-restart">ペナルティキック</span>（繰り返しで🟨）</li>
+            <li><span class="badge-danger-level" data-level="3">★3 高危険</span>　危険・故意 → <span class="badge-restart">ペナルティキック</span>＋🟨〜🟥</li>
+          </ul>
+        </div>
+
+        <details class="guide-details" style="max-width: 720px; margin: var(--space-lg) auto 0;">
+          <summary>詳しく知りたい人へ：PK/FKの違いとカードの基準</summary>
+          <div class="guide-details__body">
+            <ul>
+              <li><strong>ペナルティキック（PK）</strong>：ゴール狙い・直接タッチ・スクラム・タップが選択可能。</li>
+              <li><strong>フリーキック（FK）</strong>：ゴールは不可、直接タッチでもラインアウトにならない。</li>
+              <li><strong>イエローカード（シンビン）</strong>：10分間退場。★2以上の繰り返しや故意、プロフェッショナルファールで出る。</li>
+              <li><strong>レッドカード</strong>：即退場、試合終了まで復帰不可。★3の故意・頭部への直接接触・悪質行為。</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== 反則一覧：ハンドリング・パス系 ===== -->
+    <section class="section" aria-labelledby="handling-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Category: Handling</span>
+          <h2 id="handling-title" class="section-title">ハンドリング・パス系の反則</h2>
+          <p class="section-lead">ボールの扱いに関する基本的な反則。頻出度が高く、初心者がまず覚えるべき項目です。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <!-- ノックオン -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ノックオン</h3>
+              <span class="badge-danger-level" data-level="1">★1 低危険</span>
+              <span class="badge-restart">スクラム</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：ボールを手から前方に落とす・はじくこと。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：レフリーが胸の前で手を振り下ろすジェスチャー</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>受け損ね・タックルでのこぼれ・ハイボールのはじきなど「ミスで落とした」場合。</li>
+                  <li>再開は相手ボールのスクラム（発生場所）。カードは原則なし、意図的ならPK＋イエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- スローフォワード -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">スローフォワード／前方パス</h3>
+              <span class="badge-danger-level" data-level="1">★1 低危険</span>
+              <span class="badge-restart">スクラム</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：ボールを前方にパス・投げること（パスは後方・横のみ）。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：両手を前に突き出すジェスチャー。手から離れた瞬間の進行方向で判定</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>風で前方に流されても「前方に出た」＝反則。</li>
+                  <li>再開は相手ボールのスクラム（パスを出した場所）。カードは原則なし。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 反則一覧：オフサイド系 ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="offside-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Category: Offside</span>
+          <h2 id="offside-title" class="section-title">オフサイド系の反則</h2>
+          <p class="section-lead">「ラインより前で関わらない」が原則。状況ごとにラインの位置が変わるため、観戦中はレフリーの位置を見るとわかりやすい。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <!-- 一般的なオフサイド -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">オフサイド（一般）</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：プレーに参加できない位置（オフサイドラインより前）でプレーすること。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：レフリーが片手を水平に伸ばして反則側を指す。アドバンテージもよく適用される</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：オフサイドラインの位置</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>ラック・モール：最後尾の味方の足。スクラム：最後尾または5mライン。</li>
+                  <li>キック時はキッカーの位置、ラインアウトは10mライン。</li>
+                  <li>再開はペナルティキック（反則地点）。繰り返し・故意ならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- オフサイド（キックチェイス） -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">オフサイド（キックチェイス）</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：キッカーより前から追いかけて、10m以内で相手のプレーを妨げること。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：ボックスキック・ハイパント後によく発生。両手を前に開くジェスチャー</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：10mルールの解除条件</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>相手がボールを触る・5m走る・パス・キックするまで、オフサイド状態の味方は妨げられない側になる。</li>
+                  <li>キッカー自身とキッカーより後ろの味方は即チェイス可。</li>
+                  <li>再開はペナルティキック（妨害地点または10mライン）。故意・繰り返しならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 反則一覧：ブレイクダウン系 ===== -->
+    <section class="section" aria-labelledby="breakdown-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Category: Breakdown</span>
+          <h2 id="breakdown-title" class="section-title">ブレイクダウン（ラック・モール）系の反則</h2>
+          <p class="section-lead">試合で最も笛が鳴るエリア。ターンオーバーのチャンスでもあり、ペナルティの温床でもある。フランカー・No.8必見。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <!-- ノットリリースザボール -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ノットリリースザボール</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：タックルされた選手が、着地後すぐにボールを放さないこと。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：「持つ→放す」を示すジェスチャー。ジャッカル（奪う側）の好機でもある</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>着地したら即座にボールを放す・押し出す義務。抱え込んで時間を稼ぐのは反則。</li>
+                  <li>再開はペナルティキック（タックル地点）。繰り返し・故意ならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- ノットロールアウェイ -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ノットロールアウェイ</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：タックラーが速やかに離れず、ボールや相手の邪魔をすること。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：腕を回す「転がれ」のジェスチャー。タックラー側の義務違反</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>タックラーは即座に離れてボールへのアクセスを妨げない。体を被せてジャッカルを防ぐのも反則。</li>
+                  <li>再開はペナルティキック（タックル地点）。繰り返し・故意ならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- ハンズ・イン・ラック -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ハンズ・イン・ラック</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：ラック形成後、足以外（手・腕）でボールに触れること。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：「手を出すな」の制止ジェスチャー。ボールが出てきたら拾ってOK</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：ジャッカルとの境界線</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>膝をつかずに低い姿勢で手を伸ばすのがジャッカル。膝がついた瞬間に参加終了、そこから手を出すと反則。</li>
+                  <li>再開はペナルティキック（ラック地点）。繰り返し・故意ならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- サイドエントリー -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">サイドエントリー</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：ラック・モールに横から入ること（正しくは後方の「ゲート」から）。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：レフリーが「ゲート！ゲート！」と声で注意することも多い。守備のカウンターラック狙いで頻出</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>ラック・モールの最後尾から真っ直ぐ入るのが正規ルート。</li>
+                  <li>再開はペナルティキック（ラック地点）。繰り返しならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 反則一覧：危険なプレー系 ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="dangerous-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Category: Dangerous</span>
+          <h2 id="dangerous-title" class="section-title">危険なプレー・重大な反則</h2>
+          <p class="section-lead">選手の安全に関わる反則。即座にペナルティ、多くの場合イエロー・レッドカードの対象。観戦中にカードが出たらまずこれらを疑う。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <!-- ハイタックル -->
+          <div class="guide-card" style="border-left-color: var(--colour-danger);">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ハイタックル</h3>
+              <span class="badge-danger-level" data-level="3">★3 高危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：相手の肩より上（首・頭）へのタックル。最重点の取り締まり項目。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：首元を指すジェスチャー→TMO確認→カードの順に進むことが多い</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：カードの分かれ目（ヘッドコンタクトプロセス）</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li><strong>レッド</strong>：頭部への直接・強い接触、高い危険度、故意。</li>
+                  <li><strong>イエロー</strong>：頭部接触ありだが緩和要因あり（相手が急に低くなる等）。</li>
+                  <li><strong>PKのみ</strong>：肩ライン付近で明確な頭部接触なし。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- 危険なプレー -->
+          <div class="guide-card" style="border-left-color: var(--colour-danger);">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">危険なプレー</h3>
+              <span class="badge-danger-level" data-level="3">★3 高危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：チップタックル、スピアタックル、パンチなど怪我のリスクが極めて高い行為。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：即カードの対象。TMO必須で、後日懲戒委員会の追加処分もある</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：主な類型</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li><strong>チップタックル</strong>：持ち上げて頭から落とす。<strong>スピアタックル</strong>：逆さにして地面に叩きつける。</li>
+                  <li><strong>パンチ・肘打ち</strong>：打撃行為は即レッドの可能性大。</li>
+                  <li><strong>スタッキング</strong>：倒れた相手の上に故意に倒れ込む。<strong>首・頭への危険なクリアアウト</strong>もここに含まれる。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- コラapsing -->
+          <div class="guide-card" style="border-left-color: var(--colour-danger);">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">コラapsing</h3>
+              <span class="badge-danger-level" data-level="3">★3 高危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：スクラム・モール・ラックを故意に崩すこと。首の怪我防止で最厳罰。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：両手を上から下に崩れ落ちるジェスチャー。「押し負けそうだから崩す」も故意とみなされる</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>モールの引きずり下ろし、ラックでの故意の崩れ落ちりも含まれる。</li>
+                  <li>再開はペナルティキック。イエロー〜レッドの対象。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- オブストラクション -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">オブストラクション</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：ボールを持っていない相手を妨害・ブロックすること（スクリーニング含む）。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：両腕を交差させる「ブロック」のジェスチャー。デコイランナーとの境界が難しい</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li>ボールキャリアの前での味方のブロック、キックチェイス中の妨害、ラック横での進路封鎖など。</li>
+                  <li>再開はペナルティキック。故意・繰り返しならイエロー。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 反則一覧：スクラム・セットピース系 ===== -->
+    <section class="section" aria-labelledby="setpiece-foul-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Category: Set Piece</span>
+          <h2 id="setpiece-foul-title" class="section-title">スクラム・セットピース系の反則</h2>
+          <p class="section-lead">専門的な反則が多いエリア。フロントロー（プロップ・フッカー）以外はピンとこないかもだが、ペナルティの重みは同じ。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <!-- アーリーエンゲージ -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">アーリーエンゲージ</h3>
+              <span class="badge-danger-level" data-level="1">★1 低危険</span>
+              <span class="badge-restart">フリーキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：レフリーの「セット」の合図前にスクラムで組み合うこと。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：「クラウチ→バインド→セット」の3コールを聞き分ける。セット前の押し込みが反則</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <p>再開はフリーキック。繰り返すとペナルティ・イエローの可能性。</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- ノットストレート -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ノットストレート</h3>
+              <span class="badge-danger-level" data-level="1">★1 低危険</span>
+              <span class="badge-restart">フリーキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：スクラム投入・ラインアウトスローが真っ直ぐでないこと。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：わずかなズレはプレー続行になることも。明らかな曲がりで笛が鳴る</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <p>スクラム側はフリーキック、ラインアウト側は相手スクラム。SH・フッカーの技術ミスで、カードは原則なし。</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- ウィーリング -->
+          <div class="guide-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+              <h3 class="card-title" style="margin: 0;">ウィーリング</h3>
+              <span class="badge-danger-level" data-level="2">★2 中危険</span>
+              <span class="badge-restart">ペナルティキック</span>
+            </div>
+            <p class="guide-card__conclusion" style="font-size: 1rem;">どんな反則？：スクラムが90度以上回転すること。故意ならPK、自然なら再スクラム。</p>
+            <ul class="guide-card__list">
+              <li>観戦の見分け方：90度未満は続行、自然な回転はリセット、故意ならペナルティ</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ</summary>
+              <div class="guide-details__body">
+                <p>故意の基準は「片側が意図的に回そうとしたか」。再開はPKまたは再スクラム、故意・繰り返しならイエロー。</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== まとめテーブル ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="summary-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Quick Reference</span>
+          <h2 id="summary-title" class="section-title">反則一覧クイックリファレンス</h2>
+          <p class="section-lead">観戦中にサッと確認できる一覧表。危険度と再開方法でソート可能です。</p>
+        </header>
+
+        <div style="max-width: 100%; overflow-x: auto;">
+          <table style="width: 100%; min-width: 700px;">
+            <thead>
+              <tr>
+                <th style="width: 25%;">反則名</th>
+                <th style="width: 15%;">危険度</th>
+                <th style="width: 20%;">再開方法</th>
+                <th style="width: 25%;">カードの可能性</th>
+                <th>主な発生シーン</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ノックオン</strong></td>
+                <td><span class="badge-danger-level" data-level="1">★1</span></td>
+                <td><span class="badge-restart">スクラム</span></td>
+                <td>原則なし</td>
+                <td>キャッチミス、タックル後のこぼれ</td>
+              </tr>
+              <tr>
+                <td><strong>スローフォワード</strong></td>
+                <td><span class="badge-danger-level" data-level="1">★1</span></td>
+                <td><span class="badge-restart">スクラム</span></td>
+                <td>原則なし</td>
+                <td>前方へのパス、風で流されたパス</td>
+              </tr>
+              <tr>
+                <td><strong>オフサイド（一般）</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>繰り返し・故意で🟨</td>
+                <td>ラック・スクラム・ラインアウトのライン前</td>
+              </tr>
+              <tr>
+                <td><strong>オフサイド（キックチェイス）</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>故意・繰り返しで🟨</td>
+                <td>ボックスキック・ハイパント後の10m以内</td>
+              </tr>
+              <tr>
+                <td><strong>ノットリリースザボール</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>繰り返し・故意で🟨</td>
+                <td>タックル後、ボールを抱え込む</td>
+              </tr>
+              <tr>
+                <td><strong>ノットロールアウェイ</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>繰り返し・故意で🟨</td>
+                <td>タックラーが離れず邪魔をする</td>
+              </tr>
+              <tr>
+                <td><strong>ハンズ・イン・ラック</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>繰り返し・故意で🟨</td>
+                <td>ラックで手を出す、膝をついた状態で手を出す</td>
+              </tr>
+              <tr>
+                <td><strong>サイドエントリー</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>繰り返しで🟨</td>
+                <td>ラック・モールに横から入る</td>
+              </tr>
+              <tr>
+                <td><strong>ハイタックル</strong></td>
+                <td><span class="badge-danger-level" data-level="3">★3</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>🟨〜🟥（TMO確認）</td>
+                <td>肩より上へのタックル、頭部接触</td>
+              </tr>
+              <tr>
+                <td><strong>危険なプレー（チップ等）</strong></td>
+                <td><span class="badge-danger-level" data-level="3">★3</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>🟨〜🟥（即座）</td>
+                <td>チップタックル、スピア、パンチ、スタッキング</td>
+              </tr>
+              <tr>
+                <td><strong>コラapsing</strong></td>
+                <td><span class="badge-danger-level" data-level="3">★3</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>🟨〜🟥</td>
+                <td>スクラム・モール・ラックを故意に崩す</td>
+              </tr>
+              <tr>
+                <td><strong>オブストラクション</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">ペナルティキック</span></td>
+                <td>故意・繰り返しで🟨</td>
+                <td>ボールなき相手へのブロック・スクリーニング</td>
+              </tr>
+              <tr>
+                <td><strong>アーリーエンゲージ</strong></td>
+                <td><span class="badge-danger-level" data-level="1">★1</span></td>
+                <td><span class="badge-restart">フリーキック</span></td>
+                <td>繰り返しでPK・🟨</td>
+                <td>「セット」前に組み合う</td>
+              </tr>
+              <tr>
+                <td><strong>ノットストレート</strong></td>
+                <td><span class="badge-danger-level" data-level="1">★1</span></td>
+                <td><span class="badge-restart">FK／スクラム</span></td>
+                <td>原則なし</td>
+                <td>投入・スローが曲がる</td>
+              </tr>
+              <tr>
+                <td><strong>ウィーリング</strong></td>
+                <td><span class="badge-danger-level" data-level="2">★2</span></td>
+                <td><span class="badge-restart">PK／再スクラム</span></td>
+                <td>故意で🟨</td>
+                <td>スクラム90度以上回転</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="guide-card" style="max-width: 720px; margin: var(--space-2xl) auto 0;">
+          <p class="guide-card__title">クイックリファレンスの使い方</p>
+          <p class="guide-card__conclusion">スマホでスクショしておけば、観戦中の「今の笛、何？」が即答できる。</p>
+          <ul class="guide-card__list">
+            <li>★2のブレイクダウン系が最頻出。試合の流れを決めるのはここ</li>
+            <li>★3が出たらカードの可能性を即疑う</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 関連ページへの導線 ===== -->
+    <section class="section" aria-labelledby="related-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Next Step</span>
+          <h2 id="related-title" class="section-title">次のステップへ進もう</h2>
+          <p class="section-lead">反則図鑑を読み終えたら、保護者向けガイドと用語辞典へ。</p>
+        </header>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center;">
+          <a href="beginner-parents.html" class="btn btn-primary">保護者向けガイドへ</a>
+          <a href="glossary.html" class="btn btn-outline">用語辞典で調べる</a>
+          <a href="beginner-rules.html" class="btn btn-outline">ルールの基本に戻る</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。ルール・観戦・選手・歴史まで、愛を持って届けます。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表の歴史</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

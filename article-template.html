@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<!--
+=====================================================================
+ 【新記事作成 手順（15本目以降もこの3ステップだけ）】
+=====================================================================
+ ① このファイルをコピーして「article-15-〇〇.html」にリネームする
+    （〇〇は記事内容がわかる短い英数字。ファイル名は slug 形式）
+
+ ② 下記を差し替える
+    ・<title> と <meta name="description">
+    ・カテゴリバッジ（.article-category の文言 ＋ .article-thumb の
+      data-category 属性。beginner / japan / world / players から選択）
+    ・サムネキャッチ（.article-thumb-catch … 10〜15文字・太字で魅力的に）
+    ・タイトル（h1.article-title）、メタ情報（日付・読了時間）
+    ・#タグ（.article-tags 内を2〜3個）
+    ・目次（.toc-box のリンクと対応する各 h2 の id）
+    ・本文（下の見本パーツをコピーして使う：吹き出し3種 / リスト / 表 /
+      strong太字マーカー / バッジ / まとめボックス）
+    ・アイキャッチ画像を使う場合は .article-thumb 内のコメント位置に
+      <img> を挿入
+
+ ③ index.html と articles.html に記事カードを1枚ずつ追加する
+    ・既存カード（article-card：全体クリック対応の <a> 構成）をコピーし、
+      リンク・サムネ・タイトル・抜粋・タグ・日付を差し替える
+    ※ ヘッダー・フッターは触らなくてOK（共通パーツのため）
+
+=====================================================================
+-->
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="記事テンプレート｜ラグ友。このファイルをコピーして新しい記事を作成してください。">
+  <title>記事テンプレート｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== 記事ヘッダー ===== -->
+    <header class="article-header">
+      <div class="container">
+        <!-- カテゴリーバッジ（必ず1つ選択） -->
+        <span class="article-category">初心者</span>
+        <!-- 記事タイトル（魅力的で具体的に） -->
+        <h1 class="article-title">記事タイトルをここに入力｜具体的でクリックしたくなるタイトルに</h1>
+        <!-- メタ情報 -->
+        <div class="article-meta">
+          <time datetime="2026-01-15">2026.01.15</time>
+          <span>●</span>
+          <span>約○○分で読める</span>
+          <span>●</span>
+          <span>執筆：ラグビー・タン</span>
+        </div>
+        <!-- ===== タグ一覧（記事内容が一目でわかる #タグ を2〜3個） ===== -->
+        <ul class="article-tags" style="justify-content: center; margin-top: var(--space-md);">
+          <li><a href="#" class="article-tag">#初観戦</a></li>
+          <li><a href="#" class="article-tag">#ルール</a></li>
+          <li><a href="#" class="article-tag">#タグ3を差し替え</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ===== アイキャッチ（サムネイル枠・比率16:9） ===== -->
+    <div class="container">
+      <div class="article-eyecatch">
+        <div class="article-thumb" data-category="beginner">
+          <!-- カテゴリバッジ（data-category に合わせて文言を変更） -->
+          <span class="article-thumb-badge">初心者</span>
+          <!-- 超短文キャッチ（10〜15文字・太字） -->
+          <span class="article-thumb-catch">キャッチを10〜15文字で</span>
+          <!-- ▼VS Code編集用：画像を貼る場合はここにimgタグを入れる -->
+          <!-- <img src="images/○○.jpg" alt="" loading="lazy"> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 記事本文 ===== -->
+    <article class="article-body">
+      <!-- リード文（記事の要約・読者への約束） -->
+      <p class="article-lead" style="font-size: var(--text-lg); line-height: var(--leading-relaxed); color: var(--colour-text-muted); margin-bottom: var(--space-xl); padding-bottom: var(--space-xl); border-bottom: 1px solid var(--colour-border);">
+        この記事では、○○について××の観点から解説します。読了後には○○ができるようになります。
+      </p>
+
+      <!-- ===== 目次ボックス ===== -->
+      <div class="toc-box">
+        <h2 class="toc-title">目次<span>Contents</span></h2>
+        <ul class="toc-list">
+          <li><a href="#section-1">大見出し1のタイトル</a></li>
+          <li><a href="#section-2">大見出し2のタイトル</a></li>
+        </ul>
+      </div>
+
+      <!-- ===== 見出しレベル2（大見出し）===== -->
+      <h2 id="section-1">大見出し：記事の主要セクション</h2>
+
+      <!-- 本文テキスト -->
+      <p>ここに本文を書きます。自然な日本語で、読み手に寄り添うトーンで書いてください。一文は短めに、接続詞を使って論理的につなげます。</p>
+
+      <!-- ===== キャラクター吹き出し（3種類）===== -->
+      <!-- 編集長「ラグビー・タン」 -->
+      <div class="speech-bubble speech-bubble--editor">
+        <div class="speech-bubble-header">
+          <div class="speech-bubble-avatar">ラ</div>
+          <div>
+            <div class="speech-bubble-name">ラグビー・タン</div>
+            <div class="speech-bubble-role">編集長</div>
+          </div>
+        </div>
+        <p class="speech-bubble-text">ここには編集長からのワンポイントアドバイスや、現場の声を入れます。「現場ではこう見る」「ここがポイント」という視点で。</p>
+      </div>
+
+      <p>本文を続けます。吹き出しは適度な間隔で挟むと読みやすくなります。強調したい語句には <strong>strongタグの太字マーカー（下半分に赤の蛍光ペンが自動で付きます）</strong>を使い、1セクションに2〜3箇所までに抑えると引き締まります。</p>
+      <!-- ※ 読了プログレスバー（画面最上部の赤バー）と右下の「上へ戻る」ボタンは
+           script.js が記事ページで自動生成します。HTML側の追記は不要です。 -->
+
+      <!-- 解説「ラグビー博士」 -->
+      <div class="speech-bubble speech-bubble--doctor">
+        <div class="speech-bubble-header">
+          <div class="speech-bubble-avatar">博</div>
+          <div>
+            <div class="speech-bubble-name">ラグビー博士</div>
+            <div class="speech-bubble-role">ルール・戦術解説</div>
+          </div>
+        </div>
+        <p class="speech-bubble-text">ルールの詳細や戦術的な背景、歴史的なエピソードなど、「知的好奇心を満たす」情報をここに。難しい用語はかっこ書きで補足を。</p>
+      </div>
+
+      <p>さらに本文を続けます。</p>
+
+      <!-- 初心者キャラ -->
+      <div class="speech-bubble speech-bubble--beginner">
+        <div class="speech-bubble-header">
+          <div class="speech-bubble-avatar">初</div>
+          <div>
+            <div class="speech-bubble-name">ラグビー初心者</div>
+            <div class="speech-bubble-role">はじめてさん目線</div>
+          </div>
+        </div>
+        <p class="speech-bubble-text">「あれ？それってどういう意味？」という素朴な疑問や、初心者がつまずきやすいポイントを代弁。共感を誘う声として活用。</p>
+      </div>
+
+      <!-- ===== 見出しレベル3（中見出し）===== -->
+      <h3>中見出し：セクション内の細分化</h3>
+
+      <p>中見出しの下には、具体的な説明やリスト、表などを配置します。</p>
+
+      <!-- 箇条書きリスト -->
+      <ul>
+        <li>リスト項目1：具体的で簡潔に</li>
+        <li>リスト項目2：並列構造を保つ</li>
+        <li>リスト項目3：動詞で始めるとアクション感が出る</li>
+      </ul>
+
+      <!-- 番号付きリスト -->
+      <ol>
+        <li>ステップ1：まずはここから</li>
+        <li>ステップ2：次にこれをやる</li>
+        <li>ステップ3：最後の仕上げ</li>
+      </ol>
+
+      <!-- ===== 表（データ比較など）===== -->
+      <table>
+        <thead>
+          <tr>
+            <th>項目</th>
+            <th>内容</th>
+            <th>備考</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>項目A</td>
+            <td>内容の説明</td>
+            <td>補足情報</td>
+          </tr>
+          <tr>
+            <td>項目B</td>
+            <td>内容の説明</td>
+            <td>補足情報</td>
+          </tr>
+          <tr>
+            <td>項目C</td>
+            <td>内容の説明</td>
+            <td>補足情報</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ===== 大見出し2（サンプル） ===== -->
+      <h2 id="section-2">大見出し2：表示パーツのサンプル</h2>
+      <p>このセクションでは、バッジや埋め込みなどの表示パーツ例をまとめています。</p>
+
+      <!-- ===== 反則の危険度バッジ・再開方法バッジ（サンプル）===== -->
+      <h3>反則の危険度と再開方法の表示例</h3>
+      <p>反則解説記事では、以下のバッジを使って視覚的に伝えます。</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); margin: var(--space-md) 0;">
+        <span class="badge-danger-level" data-level="1">★1 低危険</span>
+        <span class="badge-danger-level" data-level="2">★2 中危険</span>
+        <span class="badge-danger-level" data-level="3">★3 高危険</span>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); margin: var(--space-md) 0;">
+        <span class="badge-restart">スクラム</span>
+        <span class="badge-restart">フリーキック</span>
+        <span class="badge-restart">ペナルティキック</span>
+        <span class="badge-restart">ラインアウト</span>
+      </div>
+
+
+      <!-- ===== SNS埋め込み枠（Instagram / X）===== -->
+      <h3>SNS埋め込み枠（後で公式URLを差し替え）</h3>
+
+      <!-- Instagram埋め込み枠 -->
+      <div class="sns-embed" data-platform="instagram">
+        <div class="sns-embed-header">
+          <svg class="sns-embed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span class="sns-embed-title">Instagram 投稿埋め込み</span>
+        </div>
+        <div class="sns-embed-placeholder">
+          <p>ここにInstagramの埋め込みコードを貼り付けてください</p>
+          <p><code>&lt;blockquote class="instagram-media"&gt;...&lt;/blockquote&gt;</code></p>
+          <p><code>&lt;script async src="//www.instagram.com/embed.js"&gt;&lt;/script&gt;</code></p>
+          <p style="margin-top: var(--space-md); font-size: var(--text-xs); color: var(--colour-text-subtle);">※ 公式アカウントの投稿URLをコピーし、Instagramの埋め込みコード生成ツールで取得したコードに差し替えてください</p>
+        </div>
+        <div class="sns-embed-content" aria-label="Instagram埋め込みコンテンツ"></div>
+      </div>
+
+      <!-- X（Twitter）埋め込み枠 -->
+      <div class="sns-embed" data-platform="x">
+        <div class="sns-embed-header">
+          <svg class="sns-embed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          <span class="sns-embed-title">X (Twitter) 投稿埋め込み</span>
+        </div>
+        <div class="sns-embed-placeholder">
+          <p>ここにXの埋め込みコードを貼り付けてください</p>
+          <p><code>&lt;blockquote class="twitter-tweet"&gt;...&lt;/blockquote&gt;</code></p>
+          <p><code>&lt;script async src="https://platform.twitter.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;</code></p>
+          <p style="margin-top: var(--space-md); font-size: var(--text-xs); color: var(--colour-text-subtle);">※ 公式アカウントのツイートURLをコピーし、Xの埋め込みコード生成ツール（publish.twitter.com）で取得したコードに差し替えてください</p>
+        </div>
+        <div class="sns-embed-content" aria-label="X埋め込みコンテンツ"></div>
+      </div>
+
+      <!-- ===== 画像プレースホルダー ===== -->
+      <h3>画像の配置例</h3>
+      <figure style="margin: var(--space-xl) auto; max-width: 100%;">
+        <div class="placeholder-image" style="border-radius: var(--radius-lg);" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 17"/></svg>
+        </div>
+        <figcaption>図1：キャプションをここに入力（出典があれば併記）</figcaption>
+      </figure>
+
+      <!-- ===== まとめセクション =====
+           装飾は style.css 側（赤枠の強調ボックス）で自動適用されるため、
+           HTMLにはクラスを付けるだけ。inline style は書かないこと。 -->
+      <section id="summary" class="summary-box">
+        <h2>まとめ</h2>
+        <p>この記事のポイントを3行でまとめます。</p>
+        <ul>
+          <li>ポイント1：○○について理解できる</li>
+          <li>ポイント2：○○の判断ができるようになる</li>
+          <li>ポイント3：○○への次のアクションが明確になる</li>
+        </ul>
+        <p style="margin-top: var(--space-md);"><a href="#" class="btn btn-primary">関連記事：○○もあわせて読む</a></p>
+      </section>
+    </article>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表の歴史</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

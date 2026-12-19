@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="子供がラグビーを始めたら読む本｜保護者向けガイド。ラグビーに必要な準備物（スパイク、ヘッドキャップ、マウスピース等）、試合観戦の便利グッズ、応援のコツ。スマホでタップしてチェックできる「観戦持ち物チェックリスト（保存機能付き）」を実装。">
+  <title>保護者向けガイド｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link" aria-current="page">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link" aria-current="page">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <span class="hero-badge badge badge-primary">Parents Guide</span>
+          <h1 id="hero-title" class="hero-title" style="font-size: var(--text-3xl);">子供がラグビーを始めたら読む本</h1>
+          <p class="hero-lead">準備するもの、観戦の持ち物、応援の心構え。保護者がスマホでサッと確認してすぐ使える、実用重視のガイドです。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION TABS (Beginner Guide) ===== -->
+    <nav class="section-tabs" aria-label="初心者向けガイド内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="beginner-rules.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          ルールの基本
+        </a>
+        <a href="beginner-fouls.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          反則一覧と危険度
+        </a>
+        <a href="beginner-parents.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          保護者向けガイド
+        </a>
+      </div>
+    </nav>
+
+    <!-- ===== 編集長の一言 ===== -->
+    <div class="editor-intro" style="margin-top: var(--space-xl);">
+      <div class="editor-intro-badge" aria-hidden="true">ラ</div>
+      <div class="editor-intro-body">
+        <span class="editor-intro-label">EDITOR'S NOTE</span>
+        <span class="editor-intro-name">ラグビー・タン（編集長）</span>
+        <p>お子さんのラグビー挑戦、ようこそ！最初は不安だらけでも大丈夫、仲間と一緒に大きくなる姿はきっと宝物になります。このページは観戦当日にサッと開ける「実用書」として作りました。</p>
+      </div>
+    </div>
+
+    <!-- ===== 目次 ===== -->
+    <nav class="toc-box" role="navigation" aria-label="このページの目次">
+      <h2 class="toc-title">このページの目次 <span>全4章・約3分</span></h2>
+      <ul class="toc-list">
+        <li><a href="#gear-title">始める前に準備すること（道具・費用・安全）</a></li>
+        <li><a href="#checklist-title">観戦持ち物チェックリスト</a></li>
+        <li><a href="#watching-title">試合観戦のコツ・あると便利なもの</a></li>
+        <li><a href="#cheer-title">保護者ならではの応援マナー＆心構え</a></li>
+        <li><a href="#qa-title">よくある不安 Q&A（折りたたみ）</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== 準備するもの ===== -->
+    <section class="section" aria-labelledby="gear-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Gear</span>
+          <h2 id="gear-title" class="section-title">始める前に揃えるもの</h2>
+          <p class="section-lead">チームによって指定がある場合も多いので、まずは体験会やコーチへ確認を。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">始める前にひとことで言うと</p>
+            <p class="guide-card__conclusion">まずは「汚れてもいい服」でOK。安全3点セットだけは最初に揃える。</p>
+            <ul class="guide-card__list">
+              <li><strong>道具</strong>：練習着・ストッキング・ジャージの基本3種＋スパイク（試合用）</li>
+              <li><strong>費用感</strong>：スターターセットで初期1〜3万円程度。チーム指定が多いので先に確認</li>
+              <li><strong>安全面</strong>：ヘッドキャップ・マウスピース・ショルダーガードの3点は必須級</li>
+            </ul>
+          </div>
+
+          <div class="compare-grid">
+            <div class="compare-grid__item">
+              <span class="compare-grid__label">最初に揃える</span>
+              <p class="compare-grid__head">安全3点＋練習着</p>
+              <p class="compare-grid__body"><strong>マウスピース</strong>（歯の保護・数百円〜）／<strong>ヘッドキャップ</strong>（衝撃吸収・5千〜1万5千円）／<strong>ショルダーガード</strong>（胸・肩保護・3千〜1万円）／汚れてもいいTシャツ・パンツ</p>
+            </div>
+            <div class="compare-grid__item compare-grid__item--ng" style="border-top-color: var(--colour-secondary);">
+              <span class="compare-grid__label" style="background: var(--colour-secondary);">ステップ2でOK</span>
+              <p class="compare-grid__head">本格用具</p>
+              <p class="compare-grid__body"><strong>ラグビースパイク</strong>（試合用・スタッド付き）／<strong>トレッドシューズ</strong>（練習用・土）／ラグビー専用ストッキング・ジャージ（冬は必須）</p>
+            </div>
+          </div>
+
+          <details class="guide-details">
+            <summary>詳しく知りたい人へ：購入のコツと注意点</summary>
+            <div class="guide-details__body">
+              <ul>
+                <li><strong>サイズ</strong>：成長期なので少し余裕をもたせつつ、ズレると保護性能が落ちるため大きすぎも注意。</li>
+                <li><strong>チーム指定</strong>：色やブランドが指定される場合が多い。買い足しの前に体験会やコーチへ確認を。</li>
+                <li><strong>スパイクのスタッド</strong>：競技規定で安全基準あり。専用のラグビースパイクを（サッカー用の流用は避ける）。</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 持ち物チェックリスト ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="checklist-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Checklist</span>
+          <h2 id="checklist-title" class="section-title">観戦持ち物チェックリスト</h2>
+          <p class="section-lead">「持ってくればよかった！」とならないための持ち物。タップでチェック、状態は自動保存されます。</p>
+        </header>
+
+        <div class="card" style="max-width: 640px; margin: 0 auto; padding: var(--space-xl);">
+          <div id="checklist-container">
+            <!-- チェックリストはJSで動的生成 -->
+          </div>
+          <div style="margin-top: var(--space-lg); text-align: center;">
+            <button id="checklist-reset" class="btn btn-outline btn-sm">リストをリセット</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 試合観戦のコツ ===== -->
+    <section id="watching" class="section" aria-labelledby="watching-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Watching</span>
+          <h2 id="watching-title" class="section-title">試合観戦のコツ・あると便利なもの</h2>
+        </header>
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">観戦のコツをひとことで言うと</p>
+            <p class="guide-card__conclusion">まずは「ボールと体当たり」を見る。ルールが分からなくても盛り上がれる。</p>
+            <ul class="guide-card__list">
+              <li><strong>見どころ</strong>：タックル・ラックの激しさ、ロングパスやモールの迫力がラグビー観戦の醍醐味</li>
+              <li><strong>座席</strong>：タッチライン寄りの下段が攻撃の流れを追いやすい</li>
+              <li><strong>分からなくなったら</strong>：<a href="beginner-fouls.html">反則図鑑</a>のクイックリファレンスで即確認</li>
+            </ul>
+          </div>
+          <p style="text-align: center; font-size: var(--text-sm); color: var(--colour-text-muted);">持ち物は上のチェックリストでカンペキに →</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 応援マナー＆心構え ===== -->
+    <section id="cheer" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="cheer-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Cheering</span>
+          <h2 id="cheer-title" class="section-title">保護者ならではの応援マナー＆心構え</h2>
+        </header>
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">応援マナーをひとことで言うと</p>
+            <p class="guide-card__conclusion">結果より「チャレンジしたこと」を褒める。審判には指を振らない。</p>
+            <ul class="guide-card__list">
+              <li><strong>前向きな声かけ</strong>：「いいタックルだった！」「ナイスパス！」</li>
+              <li><strong>審判の尊重</strong>：「あー今の反則は…」と責めない（子供が審判を軽視する原因に）</li>
+              <li><strong>アフターフォロー</strong>：「最後まで走り抜けたのはすごかったね」が悔しさの緩和剤</li>
+            </ul>
+          </div>
+
+          <details class="guide-details">
+            <summary>詳しく知りたい人へ：ラグビー保護者文化の特徴</summary>
+            <div class="guide-details__body">
+              <ul>
+                <li>ラグビーは「仲間・相手・審判・観客」すべてを尊重する文化のスポーツ。スタンドでも「両チームへの拍手」が普通です。</li>
+                <li>練習見学の際は、コーチの指導エリアに入らず、フェンス外から静かに見学するのがマナー。</li>
+                <li>試合後は監督・コーチの話中に声をかけず、保護者会や連絡網で質問を。</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== よくある不安 Q&A ===== -->
+    <section id="qa" class="section" aria-labelledby="qa-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Q&A</span>
+          <h2 id="qa-title" class="section-title">よくある不安 Q&A</h2>
+          <p class="section-lead">気になる質問だけ開いて読めます。</p>
+        </header>
+        <div style="max-width: 720px; margin: 0 auto;">
+          <details class="guide-details">
+            <summary>Q. ケガが心配です。本当に大丈夫？</summary>
+            <div class="guide-details__body">
+              <p>少年ラグビーではトライは禁止・タックルも年齢に応じて段階的に導入されるなど、安全を最優先した規定で行われます。ヘッドキャップ・マウスピースの着用と、コーチの指導体制を確認すれば大きな不安は減らせます。頭部への衝撃時はHIA（頭部外傷評価）制度で検査されます。</p>
+            </div>
+          </details>
+          <details class="guide-details">
+            <summary>Q. ルールが分からなくて話についていけません</summary>
+            <div class="guide-details__body">
+              <p><a href="beginner-rules.html">ルールの基本</a>で4つの柱だけ押さえれば観戦は十分楽しめます。試合中の疑問は<a href="beginner-fouls.html">反則図鑑</a>のクイックリファレンスや<a href="glossary.html">用語辞典</a>でサッと確認できます。</p>
+            </div>
+          </details>
+          <details class="guide-details">
+            <summary>Q. 初期費用はどのくらいかかる？</summary>
+            <div class="guide-details__body">
+              <p>安全3点セット（マウスピース・ヘッドキャップ・ショルダーガード）＋練習着で初期1〜3万円程度が目安。スパイクは試合出場が決まってからでも遅くありません。チームの指定を先に確認しましょう。</p>
+            </div>
+          </details>
+          <details class="guide-details">
+            <summary>Q. 小柄な子でも大丈夫？</summary>
+            <div class="guide-details__body">
+              <p>ラグビーは体重別・年齢別の区分で行われ、小柄な選手は俊足・判断力を活かせるポジション（スクラムハーフ、バックス陣）で活躍しやすい競技です。体格は必須条件ではありません。</p>
+            </div>
+          </details>
+
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center; margin-top: var(--space-2xl);">
+            <a href="beginner-rules.html" class="btn btn-primary">ルールの基本を読む</a>
+            <a href="beginner-fouls.html" class="btn btn-outline">反則一覧と危険度へ</a>
+            <a href="glossary.html" class="btn btn-outline">用語辞典で調べる</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表の歴史</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // 項目とインデックスは元のまま（localStorageの保存状態を引き継ぐ）
+      const items = [
+        { text: "双眼鏡・オペラグラス", cat: "handy" },
+        { text: "モバイルバッテリー", cat: "handy" },
+        { text: "雨具（レインコート・ポンチョ）", cat: "weather" },
+        { text: "クッション・折り畳み座布団", cat: "handy" },
+        { text: "日焼け止め・帽子（夏季）", cat: "weather" },
+        { text: "防寒具・ブランケット（冬季）", cat: "weather" },
+        { text: "飲み物（水筒・ペットボトル）", cat: "must" },
+        { text: "タオル・ウェットティッシュ", cat: "must" },
+        { text: "レジャーシート", cat: "handy" },
+        { text: "ゴミ袋", cat: "must" }
+      ];
+      const categories = [
+        { key: "must", label: "必須", color: "var(--colour-primary)" },
+        { key: "weather", label: "雨・防寒・天気対策", color: "var(--colour-secondary)" },
+        { key: "handy", label: "あると便利", color: "var(--colour-accent-hover)" }
+      ];
+
+      const container = document.getElementById('checklist-container');
+      const resetBtn = document.getElementById('checklist-reset');
+
+      function renderGroup(cat, label, color) {
+        const group = items.map((item, index) => ({ item, index })).filter(x => x.item.cat === cat);
+        if (!group.length) return '';
+        return \`
+          <h3 style="display: inline-block; margin: var(--space-lg) 0 var(--space-sm); padding: 4px 14px; font-size: var(--text-sm); font-weight: 700; color: #fff; background-color: \${color}; border-radius: 999px;">\${label}</h3>
+          \${group.map(({ item, index }) => {
+            const checked = localStorage.getItem('ragutomo_check_' + index) === 'true';
+            return \`
+              <label style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-sm) 0; cursor: pointer; border-bottom: 1px solid var(--colour-border);">
+                <input type="checkbox" data-index="\${index}" \${checked ? 'checked' : ''} style="width: 20px; height: 20px;">
+                <span style="font-size: var(--text-base); color: var(--colour-text);">\${item.text}</span>
+              </label>
+            \`;
+          }).join('')}
+        \`;
+      }
+
+      function loadChecklist() {
+        container.innerHTML = categories.map(c => renderGroup(c.key, c.label, c.color)).join('');
+
+        container.querySelectorAll('input').forEach(input => {
+          input.addEventListener('change', (e) => {
+            localStorage.setItem('ragutomo_check_' + e.target.dataset.index, e.target.checked);
+          });
+        });
+      }
+
+      resetBtn.addEventListener('click', () => {
+        items.forEach((_, index) => localStorage.removeItem('ragutomo_check_' + index));
+        loadChecklist();
+      });
+
+      loadChecklist();
+    })();
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>

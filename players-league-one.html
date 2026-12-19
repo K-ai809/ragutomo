@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="リーグワン注目選手紹介｜東芝・埼玉WK・静岡・横浜など主要チームの注目プレイヤーをカード形式で紹介。ラグ友のリーグワン選手特集ページ。">
+  <title>リーグワン注目選手紹介｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link" aria-current="page">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="モバイル用メインナビゲーション">
+        <a href="index.html#beginner" class="mobile-nav-link">初心者</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+    </div>
+
+    <!-- ===== SECTION TABS (注目選手内) ===== -->
+    <nav class="section-tabs" aria-label="注目選手内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="players-university.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+            <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path>
+          </svg>
+          大学ラグビー注目選手
+        </a>
+        <a href="players-league-one.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-4-4H11a4 4 0 0 0-4 4v2"></path>
+            <circle cx="15" cy="7" r="4"></circle>
+          </svg>
+          リーグワン
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main-content article-container">
+
+    <header class="article-header">
+      <h1 class="article-title">【リーグワン】各チームの注目プロプレイヤー特集</h1>
+      <div class="article-meta">
+        <time>2026.12.19</time>
+        <span class="category-label">LEAGUE ONE</span>
+      </div>
+    </header>
+
+    <!-- 編集者導入コメント -->
+    <div class="editor-intro">
+      <div class="editor-intro-badge" aria-hidden="true">ラ</div>
+      <div class="editor-intro-main">
+        <span class="editor-intro-label">編集者より</span>
+        <span class="editor-intro-name">ラグビー・タン</span>
+        <div class="editor-intro-body">
+          <p>リーグワンは、日本代表の主軸から世界のスター選手までが集う日本ラグビー最高峰の舞台。毎週ハイレベルな試合が観られるのが魅力です。</p>
+          <p>本ページで各チームの注目選手を押さえておけば、スタジアムでもテレビ観戦でも「この人のプレーに注目！」と楽しめること間違いなしです。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 目次 -->
+    <nav class="toc-box">
+      <div class="toc-title">目次 <span>[閉じる]</span></div>
+      <ul class="toc-list">
+        <li><a href="#toshiba">東芝ブレイブルーパス東京</a></li>
+        <li><a href="#saitama">埼玉パナソニックワイルドナイツ</a></li>
+        <li><a href="#shizuoka">静岡ブルーレヴズ</a></li>
+        <li><a href="#yokohama">横浜キヤノンイーグルス</a></li>
+        <li><a href="#mitsubishi">三菱重工相模原ダイナボアーズ</a></li>
+        <li><a href="#urayasu">浦安D-Rocks</a></li>
+        <li><a href="#kubota">クボタスピアーズ船橋・東京ベイ</a></li>
+        <li><a href="#kobe">コベルコ神戸スティーラーズ</a></li>
+        <li><a href="#tokyosg">東京サントリーサンゴリアス</a></li>
+        <li><a href="#brtokyo">リコーブラックラムズ東京</a></li>
+        <li><a href="#toyota">トヨタヴェルブリッツ</a></li>
+        <li><a href="#mie">栃木ホンダヒート</a></li>
+      </ul>
+    </nav>
+
+    <div class="article-body">
+
+      <!-- ===================== 東芝ブレイブルーパス東京 ===================== -->
+      <section id="toshiba" class="article-section">
+        <h2>東芝ブレイブルーパス東京</h2>
+
+        <!-- リーチ・マイケル -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>リーチ・マイケル <span class="univ-name">｜ 東芝ブレイブルーパス東京</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1988年10月7日</td><th>ポジション</th><td>FL/No.8</td></tr>
+                <tr><th>身長/体重</th><td>189cm / 113kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">日本ラグビー界の象徴。熱いキャプテンシーと、何度でも立ち上がるタフなコンタクトプレーでチームの精神的支柱となります。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ジョネ・ナイカブラ -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>ジョネ・ナイカブラ <span class="univ-name">｜ 東芝ブレイブルーパス東京</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1994年4月12日</td><th>ポジション</th><td>WTB</td></tr>
+                <tr><th>身長/体重</th><td>177cm / 95kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">爆発的なスピードとステップでタックラーを無力化するフィニッシャー。日本代表でも欠かせないトライゲッターです。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 埼玉パナソニックワイルドナイツ ===================== -->
+      <section id="saitama" class="article-section">
+        <h2>埼玉パナソニックワイルドナイツ</h2>
+
+        <!-- 佐藤健次 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>佐藤 健次 <span class="univ-name">｜ 埼玉パナソニックワイルドナイツ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>2003年1月4日</td><th>ポジション</th><td>HO</td></tr>
+                <tr><th>身長/体重</th><td>177cm / 108kg</td><th>代表経歴</th><td>なし</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">早稲田大での活躍を経て加入。圧倒的なボールキャリー能力と機動力で、フロントローの概念を覆すプレーヤーです。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 竹山晃暉 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>竹山 晃暉 <span class="univ-name">｜ 埼玉パナソニックワイルドナイツ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1996年9月25日</td><th>ポジション</th><td>WTB/FB</td></tr>
+                <tr><th>身長/体重</th><td>175cm / 84kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">抜群のスピードと得点感覚、そして正確なプレースキックも兼ね備えるワイルドナイツの万能バックス。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 山沢拓也 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>山沢 拓也 <span class="univ-name">｜ 埼玉パナソニックワイルドナイツ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1994年9月21日</td><th>ポジション</th><td>SO</td></tr>
+                <tr><th>身長/体重</th><td>176cm / 84kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">誰にも予測できない閃きあふれるプレーでスタジアムを沸かせる天才ファンタジスタ。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 静岡ブルーレヴズ ===================== -->
+      <section id="shizuoka" class="article-section">
+        <h2>静岡ブルーレヴズ</h2>
+
+        <!-- クワッガ・スミス -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>クワッガ・スミス <span class="univ-name">｜ 静岡ブルーレヴズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1993年6月11日</td><th>ポジション</th><td>FL/No.8</td></tr>
+                <tr><th>身長/体重</th><td>180cm / 94kg</td><th>代表経歴</th><td>南アフリカ代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">W杯連覇の南アフリカ代表。超絶なジャッカルと縦横無尽に走り回る運動量で「1人で2人分の働き」をする世界的バックローです。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- セミ・ラドラドラ -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>セミ・ラドラドラ <span class="univ-name">｜ 静岡ブルーレヴズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1992年6月13日</td><th>ポジション</th><td>CTB/WTB</td></tr>
+                <tr><th>身長/体重</th><td>190cm / 105kg</td><th>代表経歴</th><td>フィジー代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">ボールを持てば必ず魔法が起きるフィジアン・マジック。圧倒的な突破力でラインを切り裂きます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 横浜キヤノンイーグルス ===================== -->
+      <section id="yokohama" class="article-section">
+        <h2>横浜キヤノンイーグルス</h2>
+
+        <!-- 岡部崇人 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>岡部 崇人 <span class="univ-name">｜ 横浜キヤノンイーグルス</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1995年2月19日</td><th>ポジション</th><td>PR</td></tr>
+                <tr><th>身長/体重</th><td>180cm / 105kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">イーグルスの強固なスクラムを最前列で支える職人。地道なハードワークでチームを勢いづけます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 石田吉平 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>石田 吉平 <span class="univ-name">｜ 横浜キヤノンイーグルス</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>2000年4月28日</td><th>ポジション</th><td>WTB</td></tr>
+                <tr><th>身長/体重</th><td>167cm / 74kg</td><th>代表経歴</th><td>日本代表 / 7人制日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">和製「チェスリン・コルビ」と称されるスピードスター。相手を翻弄する忍者ステップで大外を駆け抜けます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 三菱重工相模原ダイナボアーズ ===================== -->
+      <section id="mitsubishi" class="article-section">
+        <h2>三菱重工相模原ダイナボアーズ</h2>
+
+        <!-- 吉田杏 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>吉田 杏 <span class="univ-name">｜ 三菱重工相模原ダイナボアーズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1995年6月30日</td><th>ポジション</th><td>No.8/FL</td></tr>
+                <tr><th>身長/体重</th><td>188cm / 108kg</td><th>代表経歴</th><td>JAPAN XV</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">強烈なボールキャリーでチームの起爆剤となるペネトレーター。ダイナボアーズの攻撃の軸です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 浦安D-Rocks ===================== -->
+      <section id="urayasu" class="article-section">
+        <h2>浦安D-Rocks</h2>
+
+        <!-- 山中亮平 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>山中 亮平 <span class="univ-name">｜ 浦安D-Rocks</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1988年6月22日</td><th>ポジション</th><td>FB/SO</td></tr>
+                <tr><th>身長/体重</th><td>188cm / 98kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">経験豊富な元日本代表の司令塔。左足からの特大ロングキックと、安定感抜群のゲームコントロールで若きチームを牽引します。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== クボタスピアーズ船橋・東京ベイ ===================== -->
+      <section id="kubota" class="article-section">
+        <h2>クボタスピアーズ船橋・東京ベイ</h2>
+
+        <!-- 紙森陽太 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>紙森 陽太 <span class="univ-name">｜ クボタスピアーズ船橋・東京ベイ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1999年4月26日</td><th>ポジション</th><td>PR</td></tr>
+                <tr><th>身長/体重</th><td>172cm / 105kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">低い姿勢から強烈に押し込むスクラムと、豊富な運動量でクボタのFW陣を支えます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- マルコム・マークス -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>マルコム・マークス <span class="univ-name">｜ クボタスピアーズ船橋・東京ベイ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1994年7月13日</td><th>ポジション</th><td>HO</td></tr>
+                <tr><th>身長/体重</th><td>189cm / 117kg</td><th>代表経歴</th><td>南アフリカ代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">世界最高峰のフッカー。スクラム、ラインアウト、ボールキャリー、そして脅威のジャッカルと、すべてにおいて規格外です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- オペティ・ヘル -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>オペティ・ヘル <span class="univ-name">｜ クボタスピアーズ船橋・東京ベイ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1998年7月22日</td><th>ポジション</th><td>PR</td></tr>
+                <tr><th>身長/体重</th><td>190cm / 127kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">120kg超えの巨体からは想像できないスピードで相手を置き去りにする衝撃的なプロップ。</p>
+                <p>日本代表でもっと見たい選手の一人です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== コベルコ神戸スティーラーズ ===================== -->
+      <section id="kobe" class="article-section">
+        <h2>コベルコ神戸スティーラーズ</h2>
+
+        <!-- ブロディ・レタリック -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>ブロディ・レタリック <span class="univ-name">｜ コベルコ神戸スティーラーズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1991年5月31日</td><th>ポジション</th><td>LO</td></tr>
+                <tr><th>身長/体重</th><td>204cm / 121kg</td><th>代表経歴</th><td>ニュージーランド代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">元世界最優秀選手。2m超えの巨躯でありながらバックス並みのパススキルと運動量を誇る、ロックの最高傑作です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 上村樹輝 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>上村 樹輝 <span class="univ-name">｜ コベルコ神戸スティーラーズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>2001年</td><th>ポジション</th><td>PR</td></tr>
+                <tr><th>身長/体重</th><td>180cm / 115kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">神戸のフロントローを担う期待の若手。スクラムの強さと激しいコンタクトプレーが魅力です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 上ノ坊駿介 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>上ノ坊 駿介 <span class="univ-name">｜ コベルコ神戸スティーラーズ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>2001年</td><th>ポジション</th><td>FB</td></tr>
+                <tr><th>身長/体重</th><td>180cm / 88kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">日本代表にも名を連ねる次世代のフルバック。カウンターアタックのキレと状況判断に優れています。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 東京サントリーサンゴリアス ===================== -->
+      <section id="tokyosg" class="article-section">
+        <h2>東京サントリーサンゴリアス</h2>
+
+        <!-- 下川申嗣 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>下川 申嗣 <span class="univ-name">｜ 東京サントリーサンゴリアス</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1999年1月17日</td><th>ポジション</th><td>FL/LO</td></tr>
+                <tr><th>身長/体重</th><td>188cm / 105kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">泥臭いタックルとブレイクダウンでのハードワークでチームを支える、献身的なプレーが光るバックロー。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ハリー・ホッキングス -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>ハリー・ホッキングス <span class="univ-name">｜ 東京サントリーサンゴリアス</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1998年7月28日</td><th>ポジション</th><td>LO</td></tr>
+                <tr><th>身長/体重</th><td>206cm / 118kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">206cmの長身を活かした圧倒的なラインアウトの支配力と、フィールド全体をカバーする機動力が持ち味。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== リコーブラックラムズ東京 ===================== -->
+      <section id="brtokyo" class="article-section">
+        <h2>リコーブラックラムズ東京</h2>
+
+        <!-- TJ・ペレナラ -->
+        <!-- ※最新所属要確認 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>TJ・ペレナラ <span class="univ-name">｜ リコーブラックラムズ東京</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1992年1月23日</td><th>ポジション</th><td>SH</td></tr>
+                <tr><th>身長/体重</th><td>184cm / 94kg</td><th>代表経歴</th><td>ニュージーランド代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">オールブラックスのレジェンドSH。力強い突破と熱いリーダーシップでチームを牽引します。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- パディー・ライアン -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>パディー・ライアン <span class="univ-name">｜ リコーブラックラムズ東京</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1988年8月9日</td><th>ポジション</th><td>PR</td></tr>
+                <tr><th>身長/体重</th><td>190cm / 120kg</td><th>代表経歴</th><td>オーストラリア代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">経験豊富なベテランプロップ。スクラムの強さとフィールドでのハードワークで前線を支えます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== トヨタヴェルブリッツ ===================== -->
+      <section id="toyota" class="article-section">
+        <h2>トヨタヴェルブリッツ</h2>
+
+        <!-- マーク・テレア -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>マーク・テレア <span class="univ-name">｜ トヨタヴェルブリッツ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1997年12月6日</td><th>ポジション</th><td>WTB</td></tr>
+                <tr><th>身長/体重</th><td>186cm / 94kg</td><th>代表経歴</th><td>ニュージーランド代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">タックラーをスルスルと交わす独特のステップと決定力で、世界のディフェンスを恐怖に陥れるウイング。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 奥井章人 -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>奥井 章人 <span class="univ-name">｜ トヨタヴェルブリッツ</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>2001年</td><th>ポジション</th><td>FL/No.8</td></tr>
+                <tr><th>身長/体重</th><td>178cm / 105kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">帝京大時代から鳴らした重戦車のようなボールキャリー。</p>
+                <p>トップリーグの猛者たちにも当たり負けしません。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 栃木ホンダヒート ===================== -->
+      <section id="mie" class="article-section">
+        <h2>栃木ホンダヒート</h2>
+
+        <!-- ワイサケ・ララトゥブア -->
+        <div class="player-profile-card">
+          <div class="profile-header">
+            <h3>ワイサケ・ララトゥブア <span class="univ-name">｜ 栃木ホンダヒート</span></h3>
+          </div>
+          <div class="player-content-wrapper">
+            <div class="player-media">
+<div class="sns-embed">
+                <!-- ▼VS Code編集用：この下のpタグを消して公式Instagram/Xの埋め込みコードを貼る -->
+                <p class="sns-placeholder">公式SNS投稿・写真を更新中…</p>
+                <!-- ▲ここまで -->
+              </div>
+            </div>
+            <div class="player-info">
+              <table class="profile-table">
+                <tr><th>生年月日</th><td>1998年</td><th>ポジション</th><td>WTB/CTB</td></tr>
+                <tr><th>身長/体重</th><td>190cm / 105kg</td><th>代表経歴</th><td>日本代表</td></tr>
+              </table>
+              <div class="player-desc card-section">
+                <div class="card-heading">一言</div>
+                <p class="card-lead">神戸からホンダヒートに移籍。恵まれた体格とフィジアン特有のステップで、幾度となくラインブレイクを果たします。</p>
+                <p>ヒートの得点源になるか注目です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。ルール・観戦・選手・歴史まで、愛を持って届けます。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&amp;A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表歴代ベスト15</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
