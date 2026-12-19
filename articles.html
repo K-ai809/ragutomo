@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ラグ友の記事一覧ページ｜初心者マナー・観戦グルメ・注目選手・大学ラグビー・リーグワン考察など、全14記事をカテゴリ別・キーワードで探せます。">
+  <title>ラグ友 記事一覧｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* articles.html 専用（style.cssには触れない） */
+    .articles-index-head {
+      max-width: 920px;
+      margin: 0 auto var(--space-xl);
+    }
+    .articles-index-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: var(--space-sm);
+    }
+    .articles-index-lead {
+      color: var(--color-text-muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: var(--space-lg);
+    }
+    .articles-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .articles-search {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      max-width: 480px;
+      width: 100%;
+    }
+    .articles-search input[type="search"] {
+      flex: 1;
+      padding: 10px 16px;
+      border: 1px solid var(--color-border, #d8d8d8);
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-text);
+      background: var(--color-surface, #fff);
+    }
+    .articles-search input[type="search"]:focus-visible {
+      outline: 2px solid var(--color-primary, #1f5a33);
+      outline-offset: 2px;
+    }
+    .articles-count {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-text-muted);
+    }
+    .articles-count strong {
+      color: var(--color-primary, #1f5a33);
+      font-size: 1.05rem;
+    }
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-lg);
+    }
+    @media (max-width: 960px) {
+      .articles-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 620px) {
+      .articles-grid { grid-template-columns: 1fr; }
+    }
+    .articles-empty {
+      text-align: center;
+      color: var(--color-text-muted);
+      padding: var(--space-xl) 0;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="world-teams.html" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link" aria-current="page">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="world-teams.html" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link" aria-current="page">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== 記事一覧 ===== -->
+    <section class="section" aria-labelledby="articles-index-title">
+      <div class="container">
+        <div class="articles-index-head">
+          <h1 id="articles-index-title" class="articles-index-title">ラグ友 記事一覧</h1>
+          <p class="articles-index-lead">ラグ友の全記事をここにまとめました。カテゴリボタンとキーワード検索で、今読みたい1本がすぐ見つかります。</p>
+
+          <!-- 編集者導入コメント -->
+          <div class="editor-intro">
+            <div class="editor-intro-badge" aria-hidden="true">ラ</div>
+            <div class="editor-intro-main">
+              <span class="editor-intro-label">編集者より</span>
+              <span class="editor-intro-name">ラグビー・タン</span>
+              <div class="editor-intro-body">
+                <p>初心者向けのマナー入門から、リーグワンや大学ラグビーの深掘り考察まで、ラグ友の記事をぜんぶ1ページに集めました。</p>
+                <p>「今どの記事を読む？」に迷ったら、まずカテゴリで絞ってみてください。あなたのラグビー熱が少しでも上がる1本が、きっと見つかります。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- カテゴリ絞り込み＋キーワード検索 -->
+        <div class="articles-toolbar">
+          <div class="category-filter" role="group" aria-label="記事カテゴリー絞り込み">
+            <button class="category-btn active" data-category="all" aria-pressed="true">すべて</button>
+            <button class="category-btn" data-category="beginner" aria-pressed="false">初心者</button>
+            <button class="category-btn" data-category="watch" aria-pressed="false">観戦・グルメ</button>
+            <button class="category-btn" data-category="player" aria-pressed="false">選手・大学</button>
+            <button class="category-btn" data-category="analysis" aria-pressed="false">考察</button>
+          </div>
+          <div class="articles-search">
+            <input type="search" id="article-search" class="glossary-search-input" placeholder="タイトル・タグで検索（例：マナー、リーグワン）" aria-label="記事をタイトルやタグで検索">
+          </div>
+          <p class="articles-count" id="articles-count" role="status" aria-live="polite">全14件中 <strong>14</strong>件を表示</p>
+        </div>
+
+        <!-- 記事グリッド（全14記事） -->
+        <div class="articles-grid" id="articles-grid">
+
+          <!-- 1 -->
+          <article class="article-card" data-category="analysis" role="listitem">
+            <div class="article-thumb" data-category="column">
+              <span class="article-thumb-badge">考察</span>
+              <span class="article-thumb-catch">優勝は誰だ？完全予想</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">考察</span>
+              <h3 class="article-card-title"><a href="article-13-2627-prediction.html">2026-27リーグワン順位予想！優勝争いの構図とダークホースを徹底考察</a></h3>
+              <p class="article-card-excerpt">ディビジョン1を4グループに整理した順位予想表。優勝候補の強みと番狂わせ候補まで対談形式で解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#リーグワン</a></li>
+                <li><a href="#" class="article-tag">#順位予想</a></li>
+                <li><a href="#" class="article-tag">#考察</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>8分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="article-card" data-category="analysis" role="listitem">
+            <div class="article-thumb" data-category="column">
+              <span class="article-thumb-badge">考察</span>
+              <span class="article-thumb-catch">あの熱狂は続いてるか？</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">考察</span>
+              <h3 class="article-card-title"><a href="article-14-boom-to-now.html">2019年の熱狂は消えたのか？日本ラグビーの「今」を本気で考える</a></h3>
+              <p class="article-card-excerpt">ONE TEAMの熱狂から現在へ。リーグワン発足や育成環境の進化を振り返り、ブームと文化の違いを愛を持って考察。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#日本ラグビー</a></li>
+                <li><a href="#" class="article-tag">#W杯2019</a></li>
+                <li><a href="#" class="article-tag">#考察</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>9分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="article-card" data-category="beginner" role="listitem">
+            <div class="article-thumb" data-category="beginner">
+              <span class="article-thumb-badge">初心者</span>
+              <span class="article-thumb-catch">初観戦マナー完全ガイド</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">初心者</span>
+              <h3 class="article-card-title"><a href="article-01-manner.html">初観戦でも安心！ラグビースタジアムのマナー＆楽しみ方入門</a></h3>
+              <p class="article-card-excerpt">服装・声出し・席でのマナーを箇条書きと表で解説。初めてのスタジアムでも安心。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#初観戦</a></li>
+                <li><a href="#" class="article-tag">#マナー</a></li>
+                <li><a href="#" class="article-tag">#入門</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>6分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="article-card" data-category="watch" role="listitem">
+            <div class="article-thumb" data-category="watch">
+              <span class="article-thumb-badge">観戦・グルメ</span>
+              <span class="article-thumb-catch">球場グルメで観戦2倍！</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">観戦・グルメ</span>
+              <h3 class="article-card-title"><a href="article-04-gourmet.html">試合前からワクワクさせないで！リーグワン5大スタジアム「スタグル＆周辺グルメ」完全ガイド</a></h3>
+              <p class="article-card-excerpt">秩父宮・味の素・花園・熊谷・ヤマハの5球場を、アクセス・名物スタグル・立ち寄りポイント付きで徹底解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#スタグル</a></li>
+                <li><a href="#" class="article-tag">#観戦グルメ</a></li>
+                <li><a href="#" class="article-tag">#リーグワン</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>10分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">次代の主役はこの5人！</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-05-future-japan.html">10年後の代表はこの顔だ！次世代の日本ラグビーを背負う若手注目選手5人特集</a></h3>
+              <p class="article-card-excerpt">次世代の代表・リーグワンを担う5人をポジション・強み付きで紹介。若手レベル向上の背景も解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#次世代選手</a></li>
+                <li><a href="#" class="article-tag">#日本代表</a></li>
+                <li><a href="#" class="article-tag">#大学ラグビー</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>10分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">あの怪物、今どこに？</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-07-highschool-star.html">花園の怪物たちは今？高校時代に無双したスター選手の「現在地」を追う</a></h3>
+              <p class="article-card-excerpt">花園や高校日本代表で無双した5人の「高校時代の無双エピソード」「現在のステージ」「進化ポイント」をカードで整理。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#高校ラグビー</a></li>
+                <li><a href="#" class="article-tag">#花園</a></li>
+                <li><a href="#" class="article-tag">#あの選手は今</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-03-15">2026.03.15</time>
+                <span>12分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">この4人、世界級です。</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-08-world-class-jp.html">強豪国を震わせる！「世界に通じる日本人選手」4選、その武器とこれから</a></h3>
+              <p class="article-card-excerpt">ディアンズ・ライリーら世界基準の日本人4人を「武器・強豪相手のインパクト・期待」で整理。日本ラグビーの進化も考察。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#日本代表</a></li>
+                <li><a href="#" class="article-tag">#世界基準</a></li>
+                <li><a href="#" class="article-tag">#注目選手</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-04-01">2026.04.01</time>
+                <span>10分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="article-card" data-category="analysis" role="listitem">
+            <div class="article-thumb" data-category="analysis">
+              <span class="article-thumb-badge">考察</span>
+              <span class="article-thumb-catch">リーグワンは世界で何位？</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">考察</span>
+              <h3 class="article-card-title"><a href="article-12-league-one-world.html">リーグワンは世界で何位なのか？海外トップリーグと徹底比較してみた結果</a></h3>
+              <p class="article-card-excerpt">TOP14・Premiership・URC・スーパーラグビーと徹底比較。スターが集まる理由と今後の課題を考察。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#リーグワン</a></li>
+                <li><a href="#" class="article-tag">#海外リーグ比較</a></li>
+                <li><a href="#" class="article-tag">#考察</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>10分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">ラガーマンは就活で強い。</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-10-job-hunting.html">「ラガーマン、欲しい」が本音らしい。企業が競って採りたがる5つの理由</a></h3>
+              <p class="article-card-excerpt">人事目線で見た5つの強み、脳筋説へのリアルな反論、就活で強みを最大化する3つのコツを解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#就活</a></li>
+                <li><a href="#" class="article-tag">#ラガーマンの強み</a></li>
+                <li><a href="#" class="article-tag">#人事の本音</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>8分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="article-card" data-category="beginner" role="listitem">
+            <div class="article-thumb" data-category="beginner">
+              <span class="article-thumb-badge">初心者</span>
+              <span class="article-thumb-catch">初観戦の見どころ5選</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">初心者</span>
+              <h3 class="article-card-title"><a href="article-02-first-watch.html">ルール知らなくてOK！初観戦が100倍楽しくなる注目ポイント5選</a></h3>
+              <p class="article-card-excerpt">タックル音・スクラム・キック・グルメ・推し探し。ルール不要で楽しむ5つの瞬間。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#初観戦</a></li>
+                <li><a href="#" class="article-tag">#見どころ</a></li>
+                <li><a href="#" class="article-tag">#入門</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>7分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">就活、ラグビー最強説。</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-09-univ-jobs.html">大学ラグビー部の就職が強すぎる件。内定先カテゴリーを一挙まとめました</a></h3>
+              <p class="article-card-excerpt">リーグワン母体企業から商社・メガバンク・大手ITまで。ラグビー部員の進路カテゴリーと強豪校の傾向を解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#大学ラグビー</a></li>
+                <li><a href="#" class="article-tag">#就職・進路</a></li>
+                <li><a href="#" class="article-tag">#ラグビー部の実力</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-06-01">2026.06.01</time>
+                <span>9分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">プロを輩出する大学はここ。</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-11-pro-univ-rank.html">プロ選手を量産する大学はここだ。リーグワン輩出数ランキングと強豪校の秘密</a></h3>
+              <p class="article-card-excerpt">帝京・明治・東海など輩出上位校の傾向と強さの秘密、Div1〜3で内定者の違いを比較表で解説。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#大学ラグビー</a></li>
+                <li><a href="#" class="article-tag">#リーグワン</a></li>
+                <li><a href="#" class="article-tag">#強豪校</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>9分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13 -->
+          <article class="article-card" data-category="player" role="listitem">
+            <div class="article-thumb" data-category="player">
+              <span class="article-thumb-badge">選手・大学</span>
+              <span class="article-thumb-catch">あのプレーが、もう一度。</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">選手・大学</span>
+              <h3 class="article-card-title"><a href="article-06-comeback.html">あの感動をもう一度！ケガと試練を乗り越える「完全復活期待」の選手5人特集</a></h3>
+              <p class="article-card-excerpt">ケガやブランクからの完全復活が待たれる国内外の5人を、全盛期の凄さと「復活したら見たいシーン」で紹介。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#復活期待</a></li>
+                <li><a href="#" class="article-tag">#日本代表</a></li>
+                <li><a href="#" class="article-tag">#応援記事</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>10分で読める</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14 -->
+          <article class="article-card" data-category="beginner" role="listitem">
+            <div class="article-thumb" data-category="beginner">
+              <span class="article-thumb-badge">初心者</span>
+              <span class="article-thumb-catch">タックル上達の4ステップ</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">初心者</span>
+              <h3 class="article-card-title"><a href="article-03-tackle.html">タックルが劇的に変わる！安全に倒す4ステップと覚悟の話</a></h3>
+              <p class="article-card-excerpt">姿勢・頭の位置・肩・バインドの基本と、よくある失敗の直し方。最後は「気持ち」の話。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#タックル</a></li>
+                <li><a href="#" class="article-tag">#技術向上</a></li>
+                <li><a href="#" class="article-tag">#入門</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-19">2026.12.19</time>
+                <span>8分で読める</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="articles-empty" id="articles-empty">条件に合う記事が見つかりませんでした。キーワードを変えてお試しください。</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="article-01-manner.html" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表の歴史</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="articles.html" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    // articles.html �専用：絞り込み件数表示＋キーワード検索（script.jsには触れない）
+    (function () {
+      'use strict';
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#articles-grid .article-card'));
+      var searchInput = document.getElementById('article-search');
+      var countEl = document.getElementById('articles-count');
+      var emptyEl = document.getElementById('articles-empty');
+      if (!cards.length || !countEl) return;
+
+      function activeCategory() {
+        var btn = document.querySelector('.category-filter .category-btn.active');
+        return btn ? btn.dataset.category : 'all';
+      }
+
+      function applyFilter() {
+        var cat = activeCategory();
+        var q = searchInput ? searchInput.value.toLowerCase().trim() : '';
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var text = card.textContent.toLowerCase();
+          var matchCat = (cat === 'all' || card.dataset.category === cat);
+          var matchKw = (q === '' || text.indexOf(q) !== -1);
+          var show = matchCat && matchKw;
+          card.hidden = !show;
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+
+        countEl.innerHTML = '全' + cards.length + '件中 <strong>' + visible + '</strong>件を表示';
+        if (emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
+      }
+
+      // カテゴリボタン（script.jsのフィルターと共存。本ページではここで件数も更新）
+      var btns = document.querySelectorAll('.category-filter .category-btn');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          // script.jsのハンドラより後に実行されるため、active状態は更新済み
+          setTimeout(applyFilter, 0);
+        });
+      });
+
+      // キーワード検索
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilter);
+      }
+
+      applyFilter();
+    })();
+  </script>
+</body>
+</html>

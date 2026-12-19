@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="歴代世界ベスト15｜ラグビー史に名を刻む世界のレジェンド15人をポジション別に選出。1〜15番のチームマップからすぐアクセス。">
+  <title>歴代世界ベスト15｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link" aria-current="page">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link" aria-current="page">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="section" aria-labelledby="best15-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">World Best 15</span>
+          <h1 id="best15-title" class="section-title">歴代世界ベスト15</h1>
+          <p class="section-lead">ラグビー史に名を刻む世界のレジェンド15人をポジション別に選出します。</p>
+        </header>
+      </div>
+    </section>
+
+    <!-- ===== SECTION TABS (世界ラグビー内) ===== -->
+    <nav class="section-tabs" aria-label="世界ラグビー内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="world-teams.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-4-4H11a4 4 0 0 0-4 4v2"></path>
+            <circle cx="15" cy="7" r="4"></circle>
+          </svg>
+          主要海外チーム
+        </a>
+        <a href="world-best15.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          歴代世界ベスト15
+        </a>
+      </div>
+    </nav>
+
+    <!-- ===== ポジション別チームマップ ===== -->
+    <section id="best15-positions" class="section" aria-labelledby="positions-heading">
+      <div class="container">
+        <div class="pitch-map" role="list" aria-label="歴代世界ベスト15 フォーメーション図">
+          <!-- 1段目：フロントロー -->
+          <div class="pitch-row pitch-row--front" role="listitem">
+            <a href="#player-1" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">1</span>
+              <span class="pitch-pin-pos">PR</span>
+              <span class="pitch-pin-name">テンダイ・ムタワリア</span>
+            </a>
+            <a href="#player-2" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">2</span>
+              <span class="pitch-pin-pos">HO</span>
+              <span class="pitch-pin-name">ケビン・メアラム</span>
+            </a>
+            <a href="#player-3" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">3</span>
+              <span class="pitch-pin-pos">PR</span>
+              <span class="pitch-pin-name">タニエラ・トゥポウ</span>
+            </a>
+          </div>
+          <!-- 2段目：ロック -->
+          <div class="pitch-row pitch-row--locks" role="listitem">
+            <a href="#player-4" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">4</span>
+              <span class="pitch-pin-pos">LO</span>
+              <span class="pitch-pin-name">エベン・エツべス</span>
+            </a>
+            <a href="#player-5" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">5</span>
+              <span class="pitch-pin-pos">LO</span>
+              <span class="pitch-pin-name">ブロディ・レタリック</span>
+            </a>
+          </div>
+          <!-- 3段目：バックロー（6と7の間に8） -->
+          <div class="pitch-row pitch-row--back" role="listitem">
+            <a href="#player-6" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">6</span>
+              <span class="pitch-pin-pos">FL</span>
+              <span class="pitch-pin-name">セバスチャン・シャバル</span>
+            </a>
+            <a href="#player-8" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">8</span>
+              <span class="pitch-pin-pos">NO8</span>
+              <span class="pitch-pin-name">アーディ・サヴェア</span>
+            </a>
+            <a href="#player-7" class="pitch-pin pitch-pin--fw">
+              <span class="pitch-pin-num">7</span>
+              <span class="pitch-pin-pos">FL</span>
+              <span class="pitch-pin-name">リッチー・マコウ</span>
+            </a>
+          </div>
+          <!-- 4段目：ハーフ団 -->
+          <div class="pitch-row pitch-row--halves" role="listitem">
+            <a href="#player-9" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">9</span>
+              <span class="pitch-pin-pos">SH</span>
+              <span class="pitch-pin-name">アーロン・スミス</span>
+            </a>
+            <a href="#player-10" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">10</span>
+              <span class="pitch-pin-pos">SO</span>
+              <span class="pitch-pin-name">ダン・カーター</span>
+            </a>
+          </div>
+          <!-- 5段目：センター＆ウイング -->
+          <div class="pitch-row pitch-row--mid" role="listitem">
+            <a href="#player-11" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">11</span>
+              <span class="pitch-pin-pos">WTB</span>
+              <span class="pitch-pin-name">ジョナ・ロムー</span>
+            </a>
+            <a href="#player-12" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">12</span>
+              <span class="pitch-pin-pos">CTB</span>
+              <span class="pitch-pin-name">マア・ノヌー</span>
+            </a>
+            <a href="#player-13" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">13</span>
+              <span class="pitch-pin-pos">CTB</span>
+              <span class="pitch-pin-name">コンラッド・スミス</span>
+            </a>
+            <a href="#player-14" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">14</span>
+              <span class="pitch-pin-pos">WTB</span>
+              <span class="pitch-pin-name">チェスリン・コルビ</span>
+            </a>
+          </div>
+          <!-- 6段目：フルバック -->
+          <div class="pitch-row pitch-row--fullback" role="listitem">
+            <a href="#player-15" class="pitch-pin pitch-pin--bk">
+              <span class="pitch-pin-num">15</span>
+              <span class="pitch-pin-pos">FB</span>
+              <span class="pitch-pin-name">ベン・スミス</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 選手詳細エリア ===== -->
+    <section id="best15-detail" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="detail-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Players</span>
+          <h2 id="detail-heading" class="section-title">選出選手 詳細</h2>
+          <p class="section-lead">FW 1〜8番・BK 9〜15番、全15人の選出選手を掲載中。</p>
+        </header>
+
+        <div class="grid grid-3">
+          <article class="card" id="player-1" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">PR 1</span>
+                <h3 class="card-title" style="margin: 0;">テンダイ・ムタワリア</h3>
+                <span class="info-chip">「ビースト（The Beast）」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">183cm/116kg</li><li class="info-chip">南アフリカ代表</li><li class="info-chip">117キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">観客からの「ビースト！」コールでお馴染み。スクラムの圧倒的な破壊力とボールキャリーで南アの2019年W杯優勝に貢献した。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-2" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">HO 2</span>
+                <h3 class="card-title" style="margin: 0;">ケビン・メアラム</h3>
+                <span class="info-chip">「オールブラックスの良心」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">181cm/108kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">132キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">NZ代表歴代トップクラスのキャップ数を誇る。機動力と強靭なフィジカル、そして紳士的な振る舞いで世界中から愛された。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-3" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">PR 3</span>
+                <h3 class="card-title" style="margin: 0;">タニエラ・トゥポウ</h3>
+                <span class="info-chip">「トンガのソー（Tongan Thor）」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">178cm/135kg</li><li class="info-chip">オーストラリア代表</li><li class="info-chip">50+キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">135kgの巨体からは想像できない爆発的なスピードとステップを持つ。現代ラグビーにおける最も規格外なプロップ。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-4" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">LO 4</span>
+                <h3 class="card-title" style="margin: 0;">エベン・エツべス</h3>
+                <span class="info-chip">「南アの暴君」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">203cm/122kg</li><li class="info-chip">南アフリカ代表</li><li class="info-chip">120+キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">世界で最も恐れられるロック。空中戦の強さはもちろん、激しい闘争心とハードタックルでFW陣に容赦なく君臨する。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-5" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">LO 5</span>
+                <h3 class="card-title" style="margin: 0;">ブロディ・レタリック</h3>
+                <span class="info-chip">「規格外の巨人」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">204cm/121kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">109キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">2m超えながらSOのようなパススキルと豊富な運動量を併せ持つ。2014年ワールドラグビー年間最優秀選手。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-6" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">FL 6</span>
+                <h3 class="card-title" style="margin: 0;">セバスチャン・シャバル</h3>
+                <span class="info-chip">「ケイブマン（穴居人）」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">191cm/115kg</li><li class="info-chip">フランス代表</li><li class="info-chip">62キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">長髪と髭を振り乱し、相手をなぎ倒す強烈なタックルと突進。その野性味あふれる風貌とプレーで世界中のファンを熱狂させた。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-7" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">FL 7</span>
+                <h3 class="card-title" style="margin: 0;">リッチー・マコウ</h3>
+                <span class="info-chip">「キャプテン・ファンタスティック」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">187cm/108kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">148キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">ラグビー界史上最高の選手と評される伝説の主将。ブレイクダウンの神様であり、W杯連覇という偉業を成し遂げた。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-8" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-primary">NO8 8</span>
+                <h3 class="card-title" style="margin: 0;">アーディ・サヴェア</h3>
+                <span class="info-chip">「ダイナミック・ランナー」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">190cm/100kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">80+キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">独特の低い姿勢から爆発的なレッグドライブで相手を切り裂く。2023年ワールドラグビー年間最優秀選手。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-9" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">SH 9</span>
+                <h3 class="card-title" style="margin: 0;">アーロン・スミス</h3>
+                <span class="info-chip">「世界最高のパスメーカー」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">171cm/83kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">125キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">針の穴を通すような正確で超高速のパス。長年オールブラックスのテンポをコントロールし続けた世界最高のSH。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-10" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">SO 10</span>
+                <h3 class="card-title" style="margin: 0;">ダン・カーター</h3>
+                <span class="info-chip">「パーフェクト・テン」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">178cm/94kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">112キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">テストマッチ歴代最多得点記録（1598点）保持者。キック、パス、ラン、ディフェンス、全てが完璧な史上最高の司令塔。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-11" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">WTB 11</span>
+                <h3 class="card-title" style="margin: 0;">ジョナ・ロムー</h3>
+                <span class="info-chip">「初代ラグビー界の世界的スター」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">196cm/120kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">63キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">100m10秒台のスピードと120kgの巨体で、相手を次々と跳ね飛ばす姿は世界に衝撃を与えたラグビー界最大のレジェンド。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-12" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">CTB 12</span>
+                <h3 class="card-title" style="margin: 0;">マア・ノヌー</h3>
+                <span class="info-chip">「ドレッドヘアの重戦車」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">182cm/108kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">103キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">FW並みのフィジカルでディフェンスを粉砕しながら、繊細なキックとパスも備えた近代インサイドセンターの完成形。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-13" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">CTB 13</span>
+                <h3 class="card-title" style="margin: 0;">コンラッド・スミス</h3>
+                <span class="info-chip">「スネーキー」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">186cm/95kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">94キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">ノヌーとの「世界最強CTBコンビ」でお馴染み。蛇のようにスルスルと抜け出すランと、高度な戦術眼でバックスを束ねた。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-14" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">WTB 14</span>
+                <h3 class="card-title" style="margin: 0;">チェスリン・コルビ</h3>
+                <span class="info-chip">「ポケット・ロケット」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">171cm/80kg</li><li class="info-chip">南アフリカ代表</li><li class="info-chip">30+キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">大男たちの間を縫うように抜ける異次元のステップ。サイズが全てではないことを体現し、南アのW杯連覇の立役者となった。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="player-15" style="scroll-margin-top: 6rem;">
+            <div class="card-content">
+              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                <span class="badge badge-secondary">FB 15</span>
+                <h3 class="card-title" style="margin: 0;">ベン・スミス</h3>
+                <span class="info-chip">「ベンダー」</span>
+              </div>
+              <ul class="info-chips" style="margin-bottom: var(--space-sm);"><li class="info-chip">186cm/93kg</li><li class="info-chip">ニュージーランド代表</li><li class="info-chip">84キャップ</li></ul>
+              <div class="card-section">
+                <h4 class="card-heading">解説</h4>
+                <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">決して派手ではないが、ハイパントキャッチ、カウンター、ディフェンスと、FBに求められる全てのプレーでミスをしない職人。</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-content">
+              <h3 class="card-title">選考基準・コラム</h3>
+              <p class="card-excerpt">選出の背景や時代別ベスト15、読者投票結果などを掲載予定。皆さんの心の中の「最強の15人」は誰ですか？</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。ルール・観戦・選手・歴史まで、愛を持って届けます。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー注目選手</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表歴代ベスト15</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

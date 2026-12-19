@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ラグビーの基本ルールを完全解説｜得点方法・前進とパス・試合時間・交代などを初心者向けに整理。間違えやすいルール（ノックオンとスローフォワードの違い、オフサイドの基本、タッチラインの扱い等）を図解風レイアウトとキャラクター吹き出しでわかりやすく解説。">
+  <title>ルールの基本｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link" aria-current="page">初心者</a>
+        <a href="index.html#japan" class="nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link" aria-current="page">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <span class="hero-badge badge badge-primary">Beginner Guide</span>
+          <h1 id="hero-title" class="hero-title" style="font-size: var(--text-3xl);">ラグビーのルールをゼロから理解</h1>
+          <p class="hero-lead">得点の取り方から、前進のルール、試合時間、交代まで。観戦前に押さえておきたい基本をすべて整理しました。間違えやすいルールも対比ボックスでスッキリ解決。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION TABS (Beginner Guide) ===== -->
+    <nav class="section-tabs" aria-label="初心者向けガイド内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="beginner-rules.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+          ルールの基本
+        </a>
+        <a href="beginner-fouls.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          反則一覧と危険度
+        </a>
+        <a href="beginner-parents.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          保護者向けガイド
+        </a>
+      </div>
+    </nav>
+
+    <!-- ===== 編集長の一言 ===== -->
+    <div class="editor-intro" style="margin-top: var(--space-xl);">
+      <div class="editor-intro-badge" aria-hidden="true">ラ</div>
+      <div class="editor-intro-body">
+        <span class="editor-intro-label">EDITOR'S NOTE</span>
+        <span class="editor-intro-name">ラグビー・タン（編集長）</span>
+        <p>ルールブックは厚いけど、観戦に必要なのは「4つの柱」だけ。まずはこのページで骨格をつかんで、実況の「今のプレーは○○」がすっと入ってくる状態を目指しましょう。</p>
+      </div>
+    </div>
+
+    <!-- ===== 目次 ===== -->
+    <nav class="toc-box" role="navigation" aria-label="このページの目次">
+      <h2 class="toc-title">このページの目次 <span>全5章・約5分</span></h2>
+      <ul class="toc-list">
+        <li><a href="#pillars-title">ラグビーを支える4つの柱</a></li>
+        <li><a href="#scoring-title">得点方法：<strong>ひとことで言うと</strong>一覧</a></li>
+        <li><a href="#forward-title">前進のルール：運ぶ・蹴る・パスする</a></li>
+        <li><a href="#time-title">試合時間・交代・特殊ルール</a></li>
+        <li><a href="#setpiece-title">セットピース：スクラムとラインアウト</a></li>
+        <li><a href="#mistakes-title">間違えやすいルール TOP5（対比で見える化）</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== 4本の柱 ===== -->
+    <section class="section" aria-labelledby="pillars-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Core Rules</span>
+          <h2 id="pillars-title" class="section-title">ラグビーを支える4つの柱</h2>
+          <p class="section-lead">この4つを押さえれば、試合の流れが「なんとなく」から「納得」に変わります。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">4つの柱をひとことで言うと</p>
+            <p class="guide-card__conclusion">「前に進めて、パスは後ろだけ、反則したら相手ボール、80分で勝負」</p>
+            <ul class="guide-card__list">
+              <li><strong>得点</strong>：インゴールで押さえたらトライ（5点）、ゴールキックで加点</li>
+              <li><strong>前進</strong>：持って走る・蹴るは自由、パスだけは後ろ・横のみ</li>
+              <li><strong>試合</strong>：前後半40分ずつ。交代は最大8名（フロントロー枠あり）</li>
+              <li><strong>再開</strong>：ボールが出たらラインアウト、反則はキックかスクラム</li>
+            </ul>
+          </div>
+          <p style="text-align: center; color: var(--colour-text-muted); font-size: var(--text-sm);">各柱の詳細は、この下で「ひとことで＋箇条書き」のカードにまとめています。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 得点のルール ===== -->
+    <section id="scoring" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="scoring-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Scoring</span>
+          <h2 id="scoring-title" class="section-title">得点方法を完全整理</h2>
+          <p class="section-lead">5種類の得点パターン。いつ、どこから、何点入るかを一目でわかる表にしました。</p>
+        </header>
+
+        <div class="guide-card" style="max-width: 720px; margin: 0 auto;">
+          <p class="guide-card__title">得点をひとことで言うと</p>
+          <p class="guide-card__conclusion">トライ5点が基本形。トライの後にキックが入って2点、反則からも3点が狙える。</p>
+          <ul class="guide-card__list">
+            <li>トライ＝相手インゴールでボールを地面に押さえる（グラウンディング）</li>
+            <li>トライの直後は必ずコンバージョンキックの権利を得る</li>
+            <li>詳しい点数と条件は下の表、キックの難しさは折りたたみで</li>
+          </ul>
+        </div>
+
+        <div class="card" style="max-width: 720px; margin: var(--space-xl) auto 0;">
+          <div class="card-content">
+            <table style="width: 100%; margin-top: var(--space-lg);">
+              <thead>
+                <tr>
+                  <th style="width: 25%;">得点方法</th>
+                  <th style="width: 15%;">点数</th>
+                  <th style="width: 35%;">条件・場所</th>
+                  <th>補足</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>トライ</strong></td>
+                  <td><span class="badge badge-primary">5点</span></td>
+                  <td>相手インゴールでボールを押さえる（グラウンディング）</td>
+                  <td>コンバージョンキックの権利獲得</td>
+                </tr>
+                <tr>
+                  <td><strong>コンバージョン</strong></td>
+                  <td><span class="badge badge-secondary">2点</span></td>
+                  <td>トライを決めた位置の延長線上からゴールキック</td>
+                  <td>プレースキック。成功で計7点に</td>
+                </tr>
+                <tr>
+                  <td><strong>ペナルティゴール</strong></td>
+                  <td><span class="badge badge-warning">3点</span></td>
+                  <td>反則を受けた位置からゴールを狙う</td>
+                  <td>直接タッチキックでラインアウトも選択可</td>
+                </tr>
+                <tr>
+                  <td><strong>ドロップゴール</strong></td>
+                  <td><span class="badge badge-accent">3点</span></td>
+                  <td>プレー中にドロップキックでゴールを狙う</td>
+                  <td>フィールドゴールとも。リアルタイムで狙う高等技術</td>
+                </tr>
+                <tr>
+                  <td><strong>ペナルティトライ</strong></td>
+                  <td><span class="badge badge-danger">7点</span></td>
+                  <td>明らかなトライ機会を反則で阻まれた場合</td>
+                  <td>コンバージョン不要。ゴールポスト下で与えられる</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <details class="guide-details" style="margin-top: var(--space-lg);">
+              <summary>詳しく知りたい人へ：コンバージョンの位置とペナルティトライ</summary>
+              <div class="guide-details__body">
+                <ul>
+                  <li><strong>コンバージョンの位置</strong>：トライを決めた位置の延長線上からキック。タッチライン際のトライは斜め角度になるため、選手は「真ん中寄りで押さえる」意識を持つ。</li>
+                  <li><strong>ペナルティゴール</strong>：反則を受けた位置から狙える。直接タッチキックを選んでラインアウトにする選択肢もある。</li>
+                  <li><strong>ペナルティトライ（7点）</strong>：明らかなトライ機会を反則で阻まれた場合。コンバージョン不要で一気に7点。</li>
+                  <li><strong>ドロップゴール（3点）</strong>：プレー中にドロップキックで狙う「フィールドゴール」。リアルタイムで決める高等技術。</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 前進とパス ===== -->
+    <section id="forward-pass" class="section" aria-labelledby="forward-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Ball Movement</span>
+          <h2 id="forward-title" class="section-title">前進のルール：運ぶ・蹴る・パスする</h2>
+          <p class="section-lead">「前にパスしてはいけない」は正しいけど、「前に進んではいけない」は間違い。ボールを前に運ぶ3つの手段を整理します。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">前進のルールをひとことで言うと</p>
+            <p class="guide-card__conclusion">「前に進むのは自由。ただしパスだけは後ろ・横に出す」</p>
+            <ul class="guide-card__list">
+              <li><strong>持って走る（キャリー）</strong>：完全に合法。タックルされるまで前進OK。タックル後はすぐボールを放す</li>
+              <li><strong>キックで前に蹴る</strong>：合法。蹴った瞬間から全員が追いかけられる。タッチに出たらラインアウト</li>
+              <li><strong>パスで繋ぐ</strong>：後ろ・横のみ。手から離れた瞬間の進行方向で判定、風で流されても前方なら反則</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 対比：ノックオン vs スローフォワード -->
+        <h3 style="text-align: center; margin: var(--space-2xl) 0 var(--space-md); font-size: var(--text-lg);">間違えやすいルール①：ノックオン vs スローフォワード</h3>
+        <div class="compare-grid" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+          <div class="compare-grid__item">
+            <span class="compare-grid__label">ノックオン</span>
+            <p class="compare-grid__head"><strong>ミスで「落とした」</strong></p>
+            <p class="compare-grid__body">ボールを手から前方に落とす・はじく。<br>キャッチミス、タックルでこぼれる、受け損じ。</p>
+            <p class="compare-grid__body" style="margin-top: var(--space-sm);"><strong>再開：相手のスクラム</strong>（★1 低危険）</p>
+          </div>
+          <div class="compare-grid__item compare-grid__item--ng">
+            <span class="compare-grid__label">スローフォワード</span>
+            <p class="compare-grid__head"><strong>意図して「投げた」</strong></p>
+            <p class="compare-grid__body">ボールを前方にパス・投げる。<br>手から離れた瞬間の進行方向で判定、風で流されても反則。</p>
+            <p class="compare-grid__body" style="margin-top: var(--space-sm);"><strong>再開：相手のスクラム</strong>（★1 低危険）</p>
+          </div>
+        </div>
+        <p style="max-width: 720px; margin: var(--space-md) auto 0; text-align: center; font-size: var(--text-sm); color: var(--colour-text-muted);">ひとことメモ：どちらも再開は同じ相手スクラム。違いは「ミスで落としたか、投げたか」だけ。</p>
+      </div>
+    </section>
+
+    <!-- ===== 試合時間・交代 ===== -->
+    <section id="time-sub" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="time-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Match Format</span>
+          <h2 id="time-title" class="section-title">試合時間・交代・特殊ルール</h2>
+          <p class="section-lead">観戦中に「今何分？」「なんで交代なの？」がわかる基礎知識。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">試合時間・交代をひとことで言うと</p>
+            <p class="guide-card__conclusion">前後半40分ずつ、交代は最大8名。実時間は90〜100分になるのが普通。</p>
+            <ul class="guide-card__list">
+              <li><strong>時間</strong>：前半40分＋ハーフタイム15分以内＋後半40分。ボールがデッドになると時計が止まる</li>
+              <li><strong>交代</strong>：最大8名、うち3名はプロップ・フッカー専用（安全確保）</li>
+              <li><strong>シンビン</strong>：イエローカードで10分間退場、その間の交代は不可</li>
+            </ul>
+          </div>
+
+          <details class="guide-details">
+            <summary>詳しく知りたい人へ：再交代・HIA・血液交代・50:22などの特殊ルール</summary>
+            <div class="guide-details__body">
+              <ul>
+                <li><strong>再交代</strong>：原則不可。ただし血液交代・HIA・前半の負傷交代は例外。</li>
+                <li><strong>HIA（頭部外傷評価）</strong>：頭部への衝撃が疑われる選手を一時的に交代させ、12分間で医師が検査。クリアすれば復帰でき、通常交代枠を消費しない。</li>
+                <li><strong>血液交代</strong>：出血している選手の処置。15分以内に戻れば交代枠を消費しない。ユニフォームの血液汚染も対象。</li>
+                <li><strong>50:22ルール</strong>：自陣50mライン内からのキックが相手22m以内でタッチを割ると、蹴ったチームのラインアウトに。</li>
+                <li><strong>ゴールライン・ドロップアウト</strong>：守備側がインゴールでボールをデッドにした場合、22mラインからドロップキックで再開。</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== セットピース ===== -->
+    <section id="setpiece" class="section" aria-labelledby="setpiece-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Set Piece</span>
+          <h2 id="setpiece-title" class="section-title">セットピース：スクラムとラインアウト</h2>
+          <p class="section-lead">決まった形で始まる「セットプレー」。戦術の仕掛け所であり、ペナルティの温床でもある。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+          <div class="guide-card">
+            <p class="guide-card__title">セットピースをひとことで言うと</p>
+            <p class="guide-card__conclusion">ボールが出た・反則があったら、決まった形（スクラムかラインアウト）で再開。</p>
+            <ul class="guide-card__list">
+              <li><strong>スクラム</strong>：フォワード8人ずつが組み合い、ボールを入れて争う。反則や軽いミスでの再開方法</li>
+              <li><strong>ラインアウト</strong>：タッチに出たらフッカーが投げ入れ、ジャンパーが空中で取る</li>
+              <li><strong>キックによる再開</strong>：重い反則はペナルティキック、軽い反則はフリーキック</li>
+            </ul>
+          </div>
+
+          <details class="guide-details">
+            <summary>詳しく知りたい人へ：スクラムのコール・ラインアウトの役割など</summary>
+            <div class="guide-details__body">
+              <ul>
+                <li><strong>スクラムのコール</strong>：「クラウチ（屈め）→ バインド（組め）→ セット（来い）」。ボールの投入は真っ直ぐ（ノットストレートは反則）。</li>
+                <li><strong>ホイール・コラプシング</strong>：90度以上の回転や故意の崩壊はペナルティ（首の怪我防止）。</li>
+                <li><strong>ラインアウトの役割</strong>：ジャンパーはロック（4・5番）など、リフターが持ち上げる。形成前なら「クイックスロー」で即攻撃も可能。</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 間違えやすいルール TOP5 ===== -->
+    <section class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="mistakes-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Common Mistakes</span>
+          <h2 id="mistakes-title" class="section-title">間違えやすいルール TOP5</h2>
+          <p class="section-lead">実況で「あれ？今の何で笛？」となりがちな5つのポイントを、キャラクター吹き出しと図解でスッキリ解決。</p>
+        </header>
+
+        <div style="max-width: 720px; margin: 0 auto;">
+
+          <!-- 1. オフサイド：対比 -->
+          <h3 style="font-size: var(--text-lg); margin: 0 0 var(--space-md);"><span class="badge badge-primary">1</span> オフサイド：「ラインより前で関わっちゃダメ」</h3>
+          <div class="compare-grid">
+            <div class="compare-grid__item">
+              <span class="compare-grid__label">オンサイド</span>
+              <p class="compare-grid__head">参加OK</p>
+              <p class="compare-grid__body">オフサイドラインより後ろ。キック時はキッカーより後ろ。ラック・スクラムは「後ろの足」より後ろ。</p>
+            </div>
+            <div class="compare-grid__item compare-grid__item--ng">
+              <span class="compare-grid__label">オフサイド</span>
+              <p class="compare-grid__head">反則</p>
+              <p class="compare-grid__body">ラインより前でプレー・妨害。キックチェイスでキッカーより前に出る。ラックの横から入る。</p>
+            </div>
+          </div>
+          <p style="text-align: center; font-size: var(--text-sm); color: var(--colour-text-muted); margin-bottom: var(--space-lg);">ひとことメモ：オフサイドラインは「動く線」。再開：<strong>ペナルティキック</strong>（★2 中危険）</p>
+
+          <!-- 2. タッチライン -->
+          <div class="guide-card">
+            <p class="guide-card__title">2. タッチラインの扱い</p>
+            <p class="guide-card__conclusion">ライン上＝イン。サッカーと逆なので要注意。</p>
+            <ul class="guide-card__list">
+              <li>ボールがライン上にある → インプレー（触ってOK）</li>
+              <li>ラインを踏んでボールを触った選手は「タッチ」→ ラインアウト</li>
+              <li>フィールド内でキャッチして着地時にラインを踏む → タッチ</li>
+            </ul>
+          </div>
+
+          <!-- 3. ラックでの手 -->
+          <div class="guide-card">
+            <p class="guide-card__title">3. ラックでの手の使用</p>
+            <p class="guide-card__conclusion">ラックができたら手はダメ。足で押し出し、後ろに出たら拾う。</p>
+            <ul class="guide-card__list">
+              <li>✅ 足でボールを後方へ押し出す（ラッキング）</li>
+              <li>✅ ボールが後方に出てきたら手で拾う（スクラムハーフなど）</li>
+              <li>🚫 ラック内で手を探る・掴む／膝をついたまま手で扱う</li>
+            </ul>
+            <details class="guide-details" style="margin-top: var(--space-md);">
+              <summary>詳しく知りたい人へ：ジャッカルとの境界線</summary>
+              <div class="guide-details__body">
+                <p>膝をつかずに低い姿勢で手を伸ばすのがジャッカル。膝がついた瞬間にラック参加終了となり、そこから手を出すと「ハンズ・イン・ラック」でペナルティ。再開：<strong>ペナルティキック</strong>（★2 中危険）。</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 4. アドバンテージ -->
+          <div class="guide-card">
+            <p class="guide-card__title">4. アドバンテージ</p>
+            <p class="guide-card__conclusion">反則があっても、被害側が有利なら笛を吹かずプレー続行。</p>
+            <ul class="guide-card__list">
+              <li>利益あり（トライ・大ゲインなど）→ そのままプレー続行</li>
+              <li>利益なし（すぐタックルされた等）→ 元の反則地点へ戻って PK/FK</li>
+              <li>アドバンテージ中に相手がさらに反則 → 反則は見逃されない</li>
+            </ul>
+          </div>
+
+          <!-- 5. 10mルール -->
+          <div class="guide-card">
+            <p class="guide-card__title">5. キックオフ・再開キックの10mルール</p>
+            <p class="guide-card__conclusion">再開キックは10mラインを越えるか、相手が触るまで味方は前進できない。</p>
+            <ul class="guide-card__list">
+              <li>10m届かずに味方が触る → 相手の選択：スクラムまたは再キック</li>
+              <li>相手が10m手前で触る → プレー続行（アドバンテージ）</li>
+              <li>直接タッチ → 相手の選択：ラインアウト／スクラム／再キック</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 関連ページへの導線 ===== -->
+    <section class="section" aria-labelledby="related-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Next Step</span>
+          <h2 id="related-title" class="section-title">次のステップへ進もう</h2>
+          <p class="section-lead">ルールの骨格がつかめたら、次は反則とポジションへ。</p>
+        </header>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center;">
+          <a href="beginner-fouls.html" class="btn btn-primary">反則一覧と危険度へ</a>
+          <a href="position-quiz.html" class="btn btn-outline">ポジション診断を試す</a>
+          <a href="glossary.html" class="btn btn-outline">用語辞典で調べる</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。ルール・観戦・選手・歴史まで、愛を持って届けます。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表の歴史</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

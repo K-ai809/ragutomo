@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="リーグワン全チーム解説｜ディビジョン1を中心に全チームの前季順位・今季注目選手・プレイスタイルをカード形式で一覧。エリア別目次からすぐアクセス。">
+  <title>リーグワン全チーム解説｜ラグ友</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="ラグ友 トップページへ">ラグ友</a>
+
+      <nav class="nav-primary" role="navigation" aria-label="メインナビゲーション">
+        <a href="index.html#beginner" class="nav-link">初心者</a>
+        <a href="index.html#japan" class="nav-link" aria-current="page">日本ラグビー</a>
+        <a href="index.html#world" class="nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="nav-link">注目選手</a>
+        <a href="articles.html" class="nav-link">記事</a>
+        <a href="position-quiz.html" class="nav-link">ポジション診断</a>
+        <a href="glossary.html" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="position-quiz.html" class="btn btn-primary">ポジション診断</a>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開閉">
+        <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="メインメニュー">
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="site-logo">ラグ友</a>
+        <button class="menu-toggle" aria-expanded="true" aria-controls="mobile-drawer" aria-label="メニューを閉じる">
+          <svg class="menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" role="navigation" aria-label="モバイルメニュー">
+        <a href="index.html#beginner" class="mobile-nav-link">初心者向けガイド</a>
+        <a href="index.html#japan" class="mobile-nav-link" aria-current="page">日本ラグビー</a>
+        <a href="index.html#world" class="mobile-nav-link">世界ラグビー</a>
+        <a href="index.html#players" class="mobile-nav-link">注目選手</a>
+        <a href="articles.html" class="mobile-nav-link">記事一覧</a>
+        <a href="position-quiz.html" class="mobile-nav-link">ポジション診断</a>
+        <a href="glossary.html" class="mobile-nav-link">用語辞典</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="position-quiz.html" class="btn btn-primary btn-block">あなたにぴったりのポジションを診断</a>
+        <a href="glossary.html" class="btn btn-outline btn-block">用語辞典でルールを調べる</a>
+      </div>
+    </div>
+    <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main role="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge badge badge-primary">Japan Rugby</span>
+          <h1 id="hero-title" class="hero-title">リーグワン全チーム解説</h1>
+          <p class="hero-lead">ディビジョン1を中心に、全チームの「前季順位」「今季注目選手」「プレイスタイル」をカードで一覧。エリア別目次からすぐ飛べます。</p>
+          <div class="hero-actions">
+            <a href="japan-best15.html" class="btn btn-secondary btn-lg">日本代表歴代ベスト15を見る</a>
+            <a href="index.html#japan" class="btn btn-outline btn-lg">日本ラグビートップへ</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ラグビーボールとゴールポストのイラスト">
+            <defs>
+              <linearGradient id="grassGradient2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2d7d46"/>
+                <stop offset="100%" stop-color="#1f5a33"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="320" fill="url(#grassGradient2)"/>
+            <line x1="40" y1="160" x2="360" y2="160" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="10,10"/>
+            <line x1="200" y1="40" x2="200" y2="280" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="10,10"/>
+            <circle cx="200" cy="160" r="50" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+            <line x1="40" y1="80" x2="360" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <line x1="40" y1="240" x2="360" y2="240" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <g transform="translate(50, 160)">
+              <rect x="-2" y="-100" width="4" height="100" fill="white" opacity="0.9"/>
+              <rect x="-30" y="-100" width="60" height="4" fill="white" opacity="0.9"/>
+              <rect x="28" y="-100" width="4" height="100" fill="white" opacity="0.9"/>
+            </g>
+            <g transform="translate(350, 160)">
+              <rect x="-2" y="-100" width="4" height="100" fill="white" opacity="0.9"/>
+              <rect x="-30" y="-100" width="60" height="4" fill="white" opacity="0.9"/>
+              <rect x="28" y="-100" width="4" height="100" fill="white" opacity="0.9"/>
+            </g>
+            <ellipse cx="200" cy="160" rx="28" ry="18" fill="#c41e3a"/>
+            <ellipse cx="200" cy="160" rx="24" ry="14" fill="#a0182e"/>
+            <path d="M176 152 Q200 140 224 152" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"/>
+            <path d="M176 168 Q200 180 224 168" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"/>
+            <line x1="192" y1="148" x2="192" y2="172" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+            <line x1="208" y1="148" x2="208" y2="172" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION TABS (日本ラグビー内) ===== -->
+    <nav class="section-tabs" aria-label="日本ラグビー内ナビゲーション">
+      <div class="section-tabs-list" role="tablist">
+        <a href="japan-league-one.html" class="section-tab active" role="tab" aria-selected="true" aria-current="page">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-4-4H11a4 4 0 0 0-4 4v2"></path>
+            <circle cx="15" cy="7" r="4"></circle>
+          </svg>
+          リーグワン全チーム
+        </a>
+        <a href="japan-best15.html" class="section-tab" role="tab" aria-selected="false">
+          <svg class="section-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          日本代表歴代ベスト15
+        </a>
+      </div>
+    </nav>
+
+    <!-- ===== TABLE OF CONTENTS ===== -->
+    <div class="toc" role="navigation" aria-label="このページの目次">
+      <div class="toc-header">
+        <h2 class="toc-title">このページの目次</h2>
+        <button class="toc-close" aria-label="目次を閉じる" style="display: none;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <ul class="toc-list">
+        <li class="toc-item">
+          <a href="#league-one-overview" class="toc-link">リーグワン概要・仕組み</a>
+        </li>
+        <li class="toc-item">
+          <a href="#division1" class="toc-link">ディビジョン1（12チーム）</a>
+          <ul class="toc-sublist">
+            <li><a href="#area-kanto" class="toc-sublink">関東エリア（5チーム）</a></li>
+            <li><a href="#area-kansai" class="toc-sublink">関西・中部エリア（4チーム）</a></li>
+            <li><a href="#area-other" class="toc-sublink">その他エリア（3チーム）</a></li>
+          </ul>
+        </li>
+        <li class="toc-item">
+          <a href="#division2" class="toc-link">ディビジョン2・3 概要</a>
+        </li>
+        <li class="toc-item">
+          <a href="#season-info" class="toc-link">最新シーズン情報の更新目安</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ===== リーグワン概要 ===== -->
+    <section id="league-one-overview" class="section" aria-labelledby="overview-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">League One</span>
+          <h2 id="overview-title" class="section-title">リーグワンの仕組みをひと目で</h2>
+          <p class="section-lead">2022年発足の日本最高峰リーグ。ディビジョン1〜3の昇降格制で、トップ12チームがディビジョン1で日本一を争う。</p>
+        </header>
+
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card-content">
+              <div class="feature-icon" style="margin-bottom: var(--space-md); background-color: var(--colour-primary-light); color: var(--colour-primary);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              </div>
+              <h3 class="card-title">ディビジョン1：12チーム</h3>
+              <p class="card-lead">プレーオフトーナメントで日本一を決定。上位4チームがプレーオフ進出。下位2チームは自動降格（入替戦あり）。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-content">
+              <div class="feature-icon" style="margin-bottom: var(--space-md); background-color: var(--colour-secondary); color: white;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              </div>
+              <h3 class="card-title">リーグ戦＋プレーオフ</h3>
+              <p class="card-lead">レギュラーシーズン（総当たり2回戦制）後、上位4チームによるプレーオフトーナメントで優勝を争う。3位決定戦も実施。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-content">
+              <div class="feature-icon" style="margin-bottom: var(--space-md); background-color: var(--colour-accent); color: var(--colour-secondary);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+              </div>
+              <h3 class="card-title">昇降格システム</h3>
+              <p class="card-lead">D1最下位はD2へ自動降格、D1 11位はD2 2位と入替戦。D2上位2チームがD1昇格（1位自動、2位入替戦）。D3からも同様。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="speech-bubble speech-bubble--editor" style="max-width: 720px; margin: var(--space-2xl) auto 0;">
+          <div class="speech-bubble-header">
+            <div class="speech-bubble-avatar">ラ</div>
+            <div>
+              <div class="speech-bubble-name">ラグビー・タン</div>
+              <div class="speech-bubble-role">編集長</div>
+            </div>
+          </div>
+          <p class="speech-bubble-text">「リーグワンは『地域密着×世界基準』がキーワード。各チームのホームスタジアムを回ると、ご当地グルメと応援文化の違いが面白いよ。まずは『自分の住むエリアのチーム』を応援するところから始めてみて！」</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ディビジョン1 チームカード ===== -->
+    <section id="division1" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="d1-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Division 1</span>
+          <h2 id="d1-title" class="section-title">ディビジョン1 全12チーム カード一覧</h2>
+          <p class="section-lead">エリア別に整理。各カードから詳細情報へジャンプ。前季順位・注目選手・プレイスタイルをひと目で比較。</p>
+        </header>
+
+        <!-- 関東エリア -->
+        <section id="area-kanto" class="mb-xl" aria-labelledby="kanto-title">
+          <h3 id="kanto-title" style="font-size: var(--text-xl); font-weight: 700; color: var(--colour-primary); margin-bottom: var(--space-lg); display: flex; align-items: center; gap: var(--space-sm);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            関東エリア（5チーム）
+          </h3>
+
+          <div class="grid grid-3">
+            <!-- 埼玉ワイルドナイツ -->
+            <article class="card team-card" id="team-saitama">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-primary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 1位</span>
+                  <span class="badge badge-neutral">埼玉</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">埼玉パナソニックワイルドナイツ</h3>
+                <p class="card-lead">王者の貫禄。堅守速攻の完成形。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">稲垣啓太（PR）</li><li class="info-chip">堀江翔太（HO）</li><li class="info-chip">ディラン・ライリー（CTB）</li><li class="info-chip">長田智希（SO）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">セットピースの圧倒的強さをベースに、少ないチャンスを確実に得点につなげる「勝ち切るラグビー」。ブレイクダウンの精度が段違い。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 東京サントリーサンゴリアス -->
+            <article class="card team-card" id="team-tokyosg">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-secondary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 2位</span>
+                  <span class="badge badge-neutral">東京</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">東京サントリーサンゴリアス</h3>
+                <p class="card-lead">華麗なアタックで魅せる名門。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">松島幸太朗（WTB）</li><li class="info-chip">流大（SO）</li><li class="info-chip">テビタ・タタフ（PR）</li><li class="info-chip">佐々木剛（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">バックスの個の強さを活かしたワイドアタックが持ち味。ターンオーバーからのカウンターはリーグ屈指の破壊力。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 東芝ブレイブルーパス東京 -->
+            <article class="card team-card" id="team-toshiba">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-warning" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 3位</span>
+                  <span class="badge badge-neutral">東京</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">東芝ブレイブルーパス東京</h3>
+                <p class="card-lead">高身長FW陣と司令塔の好バランス。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">リーチ・マイケル（FL）</li><li class="info-chip">ワーナー・ディアンズ（LO）</li><li class="info-chip">田中史朗（SH）</li><li class="info-chip">豊田将万（CTB）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">2m超えのディアンズを軸にラインアウト・モールで支配。リーチのリーダーシップと田中のテンポでゲームをコントロール。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- クボタスピアーズ船橋・東京ベイ -->
+            <article class="card team-card" id="team-kubota">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-primary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md); background-color: var(--colour-accent); color: var(--colour-secondary);">前季 4位</span>
+                  <span class="badge badge-neutral">千葉</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">クボタスピアーズ船橋・東京ベイ</h3>
+                <p class="card-lead">緻密なゲームプランとキック戦術。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">バーナード・フォーリー（SO）</li><li class="info-chip">ファフ・デクラーク（SH）</li><li class="info-chip">マリカ・コロインベテ（WTB）</li><li class="info-chip">河瀬諒介（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">世界的スターのフォーリー×デクラークのハーフ団が司る緻密なキック・チェイス戦術。エリアマネジメントで相手を追い詰める。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- リコーブラックラムズ東京 -->
+            <article class="card team-card" id="team-ricoh">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-neutral" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 7位</span>
+                  <span class="badge badge-neutral">東京</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">リコーブラックラムズ東京</h3>
+                <p class="card-lead">若手台頭で上位進出を狙う。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">ティム・ナナイ＝ウィリアムズ（FB）</li><li class="info-chip">茂野海人（CTB）</li><li class="info-chip">李承信（SO）</li><li class="info-chip">サイモン・ケレヴィ（CTB）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">ニュージーランド出身の強力バックス陣を軸に、テンポの速いアタックで得点を重ねるスタイル。守備の強度アップがカギ。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 関西・中部エリア -->
+        <section id="area-kansai" class="mb-xl" aria-labelledby="kansai-title">
+          <h3 id="kansai-title" style="font-size: var(--text-xl); font-weight: 700; color: var(--colour-secondary); margin-bottom: var(--space-lg); display: flex; align-items: center; gap: var(--space-sm);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            関西・中部エリア（4チーム）
+          </h3>
+
+          <div class="grid grid-3">
+            <!-- コベルコ神戸スティーラーズ -->
+            <article class="card team-card" id="team-kobe">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-primary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md); background-color: var(--colour-accent); color: var(--colour-secondary);">前季 5位</span>
+                  <span class="badge badge-neutral">兵庫</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">コベルコ神戸スティーラーズ</h3>
+                <p class="card-lead">具智元のスクラムと外国籍選手の破壊力。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">具智元（PR）</li><li class="info-chip">ブロディ・レタリック（LO）</li><li class="info-chip">アタアタ・モエアキオラ（CTB）</li><li class="info-chip">山中亮平（FB）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">世界最高峰のロック・レタリックを擁し、セットピースとブレイクダウンで物理的に優位に立つ。外国籍バックスの個で決める。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- トヨタヴェルブリッツ -->
+            <article class="card team-card" id="team-toyota">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-secondary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 6位</span>
+                  <span class="badge badge-neutral">愛知</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">トヨタヴェルブリッツ</h3>
+                <p class="card-lead">姫野和樹を軸にしたフィジカルラグビー。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">姫野和樹（FL）</li><li class="info-chip">アナマキ・レレイ・マフィ（NO8）</li><li class="info-chip">ジャクソン・ガーデン＝バショップ（CTB）</li><li class="info-chip">福西隼斗（SO）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">姫野・マフィの「ツインタワー」による強力キャリーでゲインラインを押し上げ、そこからバックスが展開するストレートな攻撃。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 三菱重工相模原ダイナボアーズ -->
+            <article class="card team-card" id="team-mitsubishi">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-warning" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 8位</span>
+                  <span class="badge badge-neutral">神奈川</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">三菱重工相模原ダイナボアーズ</h3>
+                <p class="card-lead">堅実な守備とキックで粘り強く戦う。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">シオサイア・フィフィタ（WTB）</li><li class="info-chip">テビタ・リー（CTB）</li><li class="info-chip">小川高廣（HO）</li><li class="info-chip">野口大輔（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">フィフィタのスピードとリーのパスセンスでカウンターを狙う。前半でリードして後半は守備でしのぐ試合運びが得意。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 静岡ブルーレヴズ -->
+            <article class="card team-card" id="team-shizuoka">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-neutral" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 9位</span>
+                  <span class="badge badge-neutral">静岡</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">静岡ブルーレヴズ</h3>
+                <p class="card-lead">若手主体で挑む「育成×挑戦」のシーズン。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">ロッコ・スミス（LO）</li><li class="info-chip">マロ・ツイタマ（WTB）</li><li class="info-chip">ヴィリアメ・ツイドラキ（NO8）</li><li class="info-chip">立川理道（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">若手のエナジーとベテラン立川の経験を融合。スピードあるアタックで相手を翻弄するが、経験不足からのミスが課題。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- その他エリア -->
+        <section id="area-other" class="mb-xl" aria-labelledby="other-title">
+          <h3 id="other-title" style="font-size: var(--text-xl); font-weight: 700; color: var(--colour-accent); margin-bottom: var(--space-lg); display: flex; align-items: center; gap: var(--space-sm);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            その他エリア（3チーム）
+          </h3>
+
+          <div class="grid grid-3">
+            <!-- 横浜キヤノンイーグルス -->
+            <article class="card team-card" id="team-yokohama">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-primary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 10位</span>
+                  <span class="badge badge-neutral">神奈川</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">横浜キヤノンイーグルス</h3>
+                <p class="card-lead">田村優・マフィのハーフ団＋FW陣で巻き返し。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">田村優（SO）</li><li class="info-chip">マフィ（NO8）</li><li class="info-chip">ジェシー・クリエル（CTB）</li><li class="info-chip">松永拓朗（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">司令塔・田村のゲームコントロールとマフィの突破力を軸に、クリエルの決定力で得点を奪う。守備の連携強化が急務。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 浦安D-Rocks -->
+            <article class="card team-card" id="team-urayasu">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-secondary" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 11位</span>
+                  <span class="badge badge-neutral">千葉</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">浦安D-Rocks</h3>
+                <p class="card-lead">入替戦勝利で残留。若手育成で底上げへ。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">セミシ・マシレワ（WTB）</li><li class="info-chip">ラタ・タンギマナ（NO8）</li><li class="info-chip">金正奎（CTB）</li><li class="info-chip">笹川大五（SH）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">マシレワの爆発的スピードを武器に、少ないチャンスをモノにするカウンター主体。セットピースの安定感向上が課題。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 栃木ホンダヒート -->
+            <article class="card team-card" id="team-mie">
+              <div class="card-content">
+                <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md);">
+                  <span class="badge badge-warning" style="font-size: var(--text-base); padding: var(--space-xs) var(--space-md);">前季 12位（D2から昇格）</span>
+                  <span class="badge badge-neutral">栃木</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom: var(--space-xs);">栃木ホンダヒート</h3>
+                <p class="card-lead">D2優勝でD1復帰。地元栃木で挑む新章。</p>
+                <div class="card-section">
+                  <h4 class="card-heading">注目選手</h4>
+                  <ul class="info-chips"><li class="info-chip">テビタ・タタフ（PR）</li><li class="info-chip">フェティア・フィンギ（WTB）</li><li class="info-chip">山田章仁（FB）</li><li class="info-chip">吉田義人（FL）</li></ul>
+                </div>
+                <div class="card-section">
+                  <h4 class="card-heading">プレイスタイル</h4>
+                  <p style="font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); margin: 0;">タタフのスクラムとフィンギのスピードで勝負。山田の経験を若手に還元し、D1定着へ「一戦必勝」で挑む。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===== ディビジョン2・3 概要 ===== -->
+    <section id="division2" class="section" aria-labelledby="d2-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Lower Divisions</span>
+          <h2 id="d2-title" class="section-title">ディビジョン2・3 概要</h2>
+          <p class="section-lead">D1昇格を目指すチーム、地域に根差したチームがしのぎを削る。D2上位はD1入替戦へ、D3上位はD2昇格へ。</p>
+        </header>
+
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="card-content">
+              <h3 class="card-title" style="color: var(--colour-primary); margin-bottom: var(--space-md);">ディビジョン2（8チーム）</h3>
+              <ul style="line-height: var(--leading-relaxed); color: var(--colour-text); padding-left: var(--space-lg); font-size: var(--text-sm);">
+                <li>日野レッドドルフィンズ（東京）</li>
+                <li>花園近鉄ライナーズ（大阪）</li>
+                <li>NECグリーンロケッツ東葛（千葉）</li>
+                <li>中国電力レッドレグリオンズ（広島）</li>
+                <li>スカイアクティブズ広島（広島）</li>
+                <li>清水建設江東ブルーシャークス（東京）</li>
+                <li>ルリーロ福岡（福岡）</li>
+                <li>マツダスカイアクティブズ（広島）</li>
+              </ul>
+              <p style="margin-top: var(--space-md); font-size: var(--text-xs); color: var(--colour-text-muted);">※ チーム構成は年度により変動します</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-content">
+              <h3 class="card-title" style="color: var(--colour-secondary); margin-bottom: var(--space-md);">ディビジョン3（複数カンファレンス）</h3>
+              <ul style="line-height: var(--leading-relaxed); color: var(--colour-text); padding-left: var(--space-lg); font-size: var(--text-sm);">
+                <li>九州電力キューデンヴォルテクス</li>
+                <li>東京ガス</li>
+                <li>日本IBM Big Blue</li>
+                <li>警視庁</li>
+                <li>自衛隊体育学校</li>
+                <li>他、地域リーグ上位チーム</li>
+              </ul>
+              <p style="margin-top: var(--space-md); font-size: var(--text-xs); color: var(--colour-text-muted);">※ カンファレンス制で実施。上位がプレーオフでD2昇格を争う</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="speech-bubble speech-bubble--doctor" style="max-width: 720px; margin: var(--space-2xl) auto 0;">
+          <div class="speech-bubble-header">
+            <div class="speech-bubble-avatar">博</div>
+            <div>
+              <div class="speech-bubble-name">ラグビー博士</div>
+              <div class="speech-bubble-role">ルール・戦術解説</div>
+            </div>
+          </div>
+          <p class="speech-bubble-text">「D2・D3には『企業チーム』として長い歴史を持つ名門も多い。花園近鉄はかつて日本選手権を制した強豪だし、NECや中国電力もトップリーグ経験豊富。昇格争いはD1以上にドラマチックだよ」</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 最新シーズン情報の更新目安（HTMLコメントで目印） ===== -->
+    <section id="season-info" class="section" style="background-color: var(--colour-bg-alt);" aria-labelledby="season-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Update Guide</span>
+          <h2 id="season-title" class="section-title">最新シーズン情報の更新目安</h2>
+          <p class="section-lead">各シーズン終了後に微調整しやすいよう、更新ポイントをHTMLコメントでマークしています。</p>
+        </header>
+
+        <div class="card" style="max-width: 720px; margin: 0 auto;">
+          <div class="card-content">
+            <h3 class="card-title" style="margin-bottom: var(--space-lg);">更新チェックリスト（コメントで目印付き）</h3>
+
+            <div style="background-color: var(--colour-surface); border: 1px solid var(--colour-border); border-radius: var(--radius-md); padding: var(--space-lg); font-family: var(--font-mono); font-size: var(--text-sm); line-height: var(--leading-relaxed); color: var(--colour-text); overflow-x: auto;">
+<pre style="margin: 0; white-space: pre-wrap;"><code>&lt;!-- UPDATE:SEASON_YEAR --&gt;  例: 2025-26
+&lt;!-- UPDATE:TEAM_RANK:[チームID] --&gt;  前季順位の更新
+&lt;!-- UPDATE:TEAM_PLAYERS:[チームID] --&gt;  注目選手の入れ替え・追加
+&lt;!-- UPDATE:TEAM_STYLE:[チームID] --&gt;  プレイスタイルの変更
+&lt;!-- UPDATE:DIV2_TEAMS --&gt;  D2チーム構成の変更
+&lt;!-- UPDATE:DIV3_TEAMS --&gt;  D3チーム構成の変更</code></pre>
+            </div>
+
+            <div style="margin-top: var(--space-lg); padding: var(--space-md); background-color: var(--colour-primary-light); border-radius: var(--radius-md);">
+              <p style="margin: 0; font-size: var(--text-sm); color: var(--colour-primary);"><strong>チームID一覧：</strong> saitama, tokyosg, toshiba, kubota, ricoh, kobe, toyota, mitsubishi, shizuoka, yokohama, urayasu, mie</p>
+            </div>
+
+            <div class="speech-bubble speech-bubble--editor" style="margin-top: var(--space-xl);">
+              <div class="speech-bubble-header">
+                <div class="speech-bubble-avatar">ラ</div>
+                <div>
+                  <div class="speech-bubble-name">ラグビー・タン</div>
+                  <div class="speech-bubble-role">編集長</div>
+                </div>
+              </div>
+              <p class="speech-bubble-text">「HTML内で『UPDATE:』で検索すれば、更新すべき箇所がすぐ見つかるようになってるよ。シーズン終了後に順位・移籍・スタイル変更をサッと反映できるはず！」</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 関連リンク ===== -->
+    <section class="section" aria-labelledby="related-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">More</span>
+          <h2 id="related-title" class="section-title">日本ラグビーをもっと楽しむ</h2>
+          <p class="section-lead">チームを知ったら、次は選手・歴史・大学ラグビーへ。</p>
+        </header>
+        <div class="grid grid-3">
+          <a href="japan-best15.html" class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 class="feature-title">日本代表歴代ベスト15</h3>
+            <p class="feature-desc">ピッチフォーメーション図から15人のレジェンドへジャンプ。各ポジションの至宝を解説。</p>
+          </a>
+          <a href="index.html#articles" class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <line x1="10" y1="9" x2="8" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">リーグワン関連記事</h3>
+            <p class="feature-desc">ルーキー特集、戦術分析、観戦レポートなど記事一覧から深掘り。</p>
+          </a>
+          <a href="position-quiz.html" class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">あなたの適性ポジションは？</h3>
+            <p class="feature-desc">5問で診断。あなたの体格・性格に合うポジションと、そのチームでの役割がわかります。</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">ラグ友</a>
+          <p class="footer-desc">初心者からマニアまで、全人類がラグビーを好きになるための総合情報メディア。ルール・観戦・選手・歴史まで、愛を持って届けます。</p>
+        </div>
+        <nav class="footer-nav" aria-label="サイトマップ">
+          <h3 class="footer-nav-title">メインコンテンツ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#beginner" class="footer-nav-link">初心者向けガイド</a></li>
+            <li><a href="index.html#japan" class="footer-nav-link">日本ラグビー</a></li>
+            <li><a href="index.html#world" class="footer-nav-link">世界ラグビー</a></li>
+            <li><a href="index.html#players" class="footer-nav-link">注目選手</a></li>
+            <li><a href="articles.html" class="footer-nav-link">記事一覧</a></li>
+            <li><a href="position-quiz.html" class="footer-nav-link">ポジション診断</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="初心者向け">
+          <h3 class="footer-nav-title">初心者の方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="beginner-rules.html" class="footer-nav-link">ルールの基本</a></li>
+            <li><a href="beginner-fouls.html" class="footer-nav-link">反則と危険度</a></li>
+            <li><a href="#" class="footer-nav-link">観戦マナー</a></li>
+            <li><a href="beginner-parents.html" class="footer-nav-link">保護者向けQ&A</a></li>
+            <li><a href="glossary.html" class="footer-nav-link">用語辞典</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="マニア向け">
+          <h3 class="footer-nav-title">もっと深く知りたい方へ</h3>
+          <ul class="footer-nav-list">
+            <li><a href="japan-league-one.html" class="footer-nav-link">リーグワン全チーム</a></li>
+            <li><a href="japan-best15.html" class="footer-nav-link">日本代表歴代ベスト15</a></li>
+            <li><a href="players-university.html" class="footer-nav-link">大学ラグビー</a></li>
+            <li><a href="players-league-one.html" class="footer-nav-link">リーグワン注目選手</a></li>
+            <li><a href="world-teams.html" class="footer-nav-link">主要海外チーム</a></li>
+            <li><a href="world-best15.html" class="footer-nav-link">歴代世界ベスト15</a></li>
+            <li><a href="#" class="footer-nav-link">戦術・考察記事</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ラグ友. All rights reserved.</p>
+        <div class="editor-profile" aria-labelledby="editor-name">
+          <div class="editor-avatar" aria-hidden="true">ラ</div>
+          <div class="editor-info">
+            <p id="editor-name" class="editor-name">ラグビー・タン</p>
+            <p class="editor-desc">ラグビー一筋。全人類がラグビーを好きになることが目標。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
