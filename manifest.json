@@ -1,0 +1,18 @@
+{
+  "name": "ラグ友",
+  "short_name": "ラグ友",
+  "description": "ラグビー初心者向けの総合情報サイト。ルール解説、観戦ガイド、注目選手、ポジション診断など。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c8102e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

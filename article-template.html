@@ -36,6 +36,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="記事テンプレート｜ラグ友">
+  <meta property="og:description" content="記事テンプレート｜ラグ友。このファイルをコピーして新しい記事を作成してください。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ragutomo.vercel.app/article-template.html">
+  <meta property="og:site_name" content="ラグ友">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "記事タイトルをここに入力",
+  "author": {
+    "@type": "Person",
+    "name": "ラグビー・タン"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ラグ友"
+  },
+  "datePublished": "2026-01-15",
+  "description": "記事テンプレート",
+  "url": "https://ragutomo.vercel.app/article-template.html",
+  "mainEntityOfPage": "https://ragutomo.vercel.app/article-template.html"
+}
+  </script>
 </head>
 <body>
   <!-- ===== HEADER ===== -->
@@ -330,6 +357,53 @@
         </ul>
         <p style="margin-top: var(--space-md);"><a href="#" class="btn btn-primary">関連記事：○○もあわせて読む</a></p>
       </section>
+
+      <!-- ===== シェア ===== -->
+      <section class="share-box" aria-label="この記事をシェア">
+        <h2 class="share-title">この記事をシェアする</h2>
+        <div class="share-buttons">
+          <a class="share-btn share-btn-x" data-share="x" href="#" target="_blank" rel="noopener" aria-label="X（Twitter）でポスト">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            X（Twitter）でポスト
+          </a>
+          <a class="share-btn share-btn-line" data-share="line" href="#" target="_blank" rel="noopener" aria-label="LINEで送る">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.775.038 1.08l-.164 1.02c-.05.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975 1.74-1.912 2.548-3.86 2.548-5.968zm-8.51 3.337h-2.36v-3.87l-3.05 3.87h-2.29V6.32h2.36v3.862l3.04-3.861h2.3z"/></svg>
+            LINEで送る
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== あわせて読みたいおすすめ記事 ===== -->
+      <section class="related-box" aria-labelledby="related-heading">
+        <h2 class="related-heading" id="related-heading">あわせて読みたい<span class="related-heading-en">Related Articles</span></h2>
+        <div class="related-cards">
+          <a href="article-01-manner.html" class="related-card">
+            <span class="related-card-category" data-category="beginner">初心者</span>
+            <span class="related-card-title">初観戦でも安心！ラグビー観戦マナー入門</span>
+            <span class="related-card-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="article-02-first-watch.html" class="related-card">
+            <span class="related-card-category" data-category="beginner">初心者</span>
+            <span class="related-card-title">ルール不要！初観戦で絶対見るべき瞬間5選</span>
+            <span class="related-card-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="article-03-tackle.html" class="related-card">
+            <span class="related-card-category" data-category="beginner">初心者</span>
+            <span class="related-card-title">タックルが劇的に上達！安全に倒す4ステップと心構え</span>
+            <span class="related-card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== ポジション診断バナー ===== -->
+      <a href="position-quiz.html" class="quiz-banner" aria-label="30秒ポジション診断を受ける">
+        <span class="quiz-banner-body">
+          <span class="quiz-banner-lead">あなたはどのポジション？</span>
+          <span class="quiz-banner-title">30秒ポジション診断</span>
+          <span class="quiz-banner-sub">初心者向け・全8問。ラグ友の診断があなたの型を見つけます</span>
+        </span>
+        <span class="quiz-banner-btn">診断してみる<span aria-hidden="true"> →</span></span>
+      </a>
     </article>
   </main>
 

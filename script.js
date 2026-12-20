@@ -7,6 +7,21 @@
   'use strict';
 
   // ==========================================
+  // 記事シェアボタン（X / LINE）
+  // ==========================================
+  function initShareButtons() {
+    const pageUrl = encodeURIComponent(location.href.split('#')[0]);
+    const pageTitle = encodeURIComponent(document.title);
+
+    $$('.share-btn[data-share="x"]').forEach(btn => {
+      btn.href = `https://twitter.com/intent/tweet?text=${pageTitle}&url=${pageUrl}`;
+    });
+    $$('.share-btn[data-share="line"]').forEach(btn => {
+      btn.href = `https://social-plugins.line.me/lineit/share?url=${pageUrl}`;
+    });
+  }
+
+  // ==========================================
   // ユーティリティ関数
   // ==========================================
   const $ = (selector, context = document) => context.querySelector(selector);
@@ -433,8 +448,33 @@
             <span class="quiz-stat-label">判断力</span>
           </div>
         </div>
+        <div class="quiz-result-share">
+          <p class="quiz-result-share-label">診断結果をシェアしよう！</p>
+          <div class="share-buttons">
+            <a class="share-btn share-btn-x" data-share="quiz-x" href="#" target="_blank" rel="noopener" aria-label="診断結果をX（Twitter）でシェア">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              診断結果をXでシェア
+            </a>
+            <a class="share-btn share-btn-line" data-share="quiz-line" href="#" target="_blank" rel="noopener" aria-label="診断結果をLINEで送る">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.775.038 1.08l-.164 1.02c-.05.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975 1.74-1.912 2.548-3.86 2.548-5.968zm-8.51 3.337h-2.36v-3.87l-3.05 3.87h-2.29V6.32h2.36v3.862l3.04-3.861h2.3z"/></svg>
+              友達にLINEで送る
+            </a>
+          </div>
+        </div>
         <button class="btn btn-primary btn-lg quiz-restart">もう一度診断する</button>
       `;
+
+      // 診断結果シェアボタン（ポジション名を投稿文に自動挿入）
+      const quizX = $('[data-share="quiz-x"]', resultEl);
+      const quizLine = $('[data-share="quiz-line"]', resultEl);
+      const quizText = encodeURIComponent(`ラグ友のポジション診断をしたら、私は「${result.name}」タイプでした！あなたはどのポジション？`);
+      const quizPageUrl = encodeURIComponent(`${location.origin}${location.pathname}`);
+      if (quizX) {
+        quizX.href = `https://twitter.com/intent/tweet?text=${quizText}&url=${quizPageUrl}`;
+      }
+      if (quizLine) {
+        quizLine.href = `https://social-plugins.line.me/lineit/share?url=${quizPageUrl}&text=${quizText}`;
+      }
 
       // 再診断ボタン
       const restartBtn = $('.quiz-restart', resultEl);
@@ -785,6 +825,7 @@
     initActiveNav();
     initReadingProgress();
     initToTopButton();
+    initShareButtons();
   }
 
   init();
