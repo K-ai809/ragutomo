@@ -19,6 +19,60 @@
     $$('.share-btn[data-share="line"]').forEach(btn => {
       btn.href = `https://social-plugins.line.me/lineit/share?url=${pageUrl}`;
     });
+
+    // 「URLをコピー」ボタン（タップでコピー＋「コピーしました！」トースト）
+    $$('.share-btn[data-share="copy"]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const url = location.href.split('#')[0];
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(url);
+          } else {
+            // 古いブラウザ向けフォールバック
+            const ta = document.createElement('textarea');
+            ta.value = url;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          }
+          showCopyToast('コピーしました！');
+        } catch (e) {
+          showCopyToast('コピーできませんでした');
+        }
+      });
+    });
+  }
+
+  // コピー完了トースト（再利用可能な1個だけ生成）
+  function showCopyToast(message) {
+    let toast = $('.copy-toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'copy-toast';
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    clearTimeout(showCopyToast._timer);
+    showCopyToast._timer = setTimeout(() => {
+      toast.classList.remove('is-visible');
+    }, 1800);
+  }
+
+  // ==========================================
+  // 折りたたみ目次（スマホでは初期状態を閉じる / PCは開いたまま）
+  // ==========================================
+  function initTocDetails() {
+    $$('.toc-details').forEach(details => {
+      if (window.matchMedia('(max-width: 768px)').matches) {
+        details.removeAttribute('open');
+      }
+    });
   }
 
   // ==========================================
@@ -826,6 +880,7 @@
     initReadingProgress();
     initToTopButton();
     initShareButtons();
+    initTocDetails();
   }
 
   init();

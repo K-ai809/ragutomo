@@ -94,20 +94,10 @@
   --bp-xl: 1280px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --colour-bg: #141414;
-    --colour-bg-alt: #1c1c1c;
-    --colour-surface: #1e1e1e;
-    --colour-surface-elevated: #242424;
-    --colour-text: #f0f0f0;
-    --colour-text-muted: #a0a0a0;
-    --colour-text-subtle: #707070;
-    --colour-border: #333;
-    --colour-border-strong: #444;
-    --colour-primary-light: #3a0d13;
-    --colour-focus: #e84d5f;
-  }
+/* テーマはライト固定（iOS Safariのダークモードで文字色トークンだけ暗転し、
+   背景はライトのまま残る混在バグを根絶するため、ダークトークンは廃止） */
+:root {
+  color-scheme: light;
 }
 
 @font-face {
@@ -409,12 +399,6 @@ h1, h2, h3, h4, h5, h6 {
   border-bottom: 1px solid var(--colour-border);
 }
 
-@media (prefers-color-scheme: dark) {
-  .site-header {
-    background-color: rgba(20, 20, 20, 0.95);
-  }
-}
-
 .header-inner {
   display: flex;
   align-items: center;
@@ -504,20 +488,21 @@ h1, h2, h3, h4, h5, h6 {
   height: 24px;
 }
 
+/* 閉じている状態＝三本線（menu-icon-open）、開いている状態＝×（menu-icon-close） */
 .menu-toggle[aria-expanded="true"] .menu-icon-open {
-  display: block;
+  display: none;
 }
 
 .menu-toggle[aria-expanded="true"] .menu-icon-close {
-  display: none;
+  display: block;
 }
 
 .menu-toggle[aria-expanded="false"] .menu-icon-open {
-  display: none;
+  display: block;
 }
 
 .menu-toggle[aria-expanded="false"] .menu-icon-close {
-  display: block;
+  display: none;
 }
 
 /* Mobile drawer */
@@ -1371,6 +1356,13 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--colour-text-muted);
 }
 
+/* 区切り（HTML側の●を廃止し、CSS側で項目間にだけ表示） */
+.article-meta > * + *::before {
+  content: "・";
+  color: var(--colour-text-subtle);
+  margin-right: var(--space-md);
+}
+
 .article-body {
   max-width: 720px;
   margin: 0 auto;
@@ -1799,12 +1791,6 @@ h1, h2, h3, h4, h5, h6 {
   border-bottom: 1px solid var(--colour-border);
   padding: var(--space-md) 0;
   margin-bottom: var(--space-xl);
-}
-
-@media (prefers-color-scheme: dark) {
-  .section-tabs {
-    background-color: var(--colour-surface-elevated);
-  }
 }
 
 .section-tabs-list {
@@ -3537,5 +3523,168 @@ body:has(> main > article.article-body) {
   .related-card:hover,
   .quiz-banner:hover {
     transform: none;
+  }
+}
+
+/* ============================================================
+   折りたたみ目次（details/summary・記事ページ）
+   PC は open 属性で常に開いたまま＝既存表示と同じ見た目
+   ============================================================ */
+.toc-details > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.toc-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ============================================================
+   URLをコピー シェアボタン ＆ コピー完了トースト
+   ============================================================ */
+.share-btn-copy {
+  background-color: var(--colour-secondary);
+}
+
+.copy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(96px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 8px);
+  z-index: var(--z-toast);
+  padding: 10px 18px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base), transform var(--transition-base), visibility var(--transition-base);
+  pointer-events: none;
+}
+
+.copy-toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+/* ============================================================
+   スマホ幅（max-width: 768px）専用の調整
+   ※ PC幅（769px以上）のレイアウトには一切影響しない
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* 折りたたみ目次：開閉ラベル（PCでは非表示＝既存表示のまま） */
+  .toc-details > summary {
+    position: relative;
+    padding-right: 5.8em;
+  }
+
+  .toc-details > summary::after {
+    content: "開く ▾";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    opacity: 0.85;
+  }
+
+  .toc-details[open] > summary::after {
+    content: "閉じる ▴";
+  }
+
+  /* 最小タップ領域 44px（リンク・ボタン・タグ類） */
+  .share-btn,
+  .article-tag,
+  .category-btn,
+  .glossary-category-btn,
+  .quiz-option {
+    min-height: 44px;
+  }
+
+  /* タップ時のフィードバック */
+  .share-btn:active,
+  .article-tag:active,
+  .category-btn:active,
+  .glossary-category-btn:active,
+  .quiz-option:active,
+  .toc-box .toc-list a:active {
+    transform: scale(0.96);
+  }
+
+  /* iOS Safari の勝手ズーム防止：入力系は 16px 以上 */
+  .glossary-search-input,
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  /* iOS Safari の下部フローティングバー対策＋「トップへ戻る」ボタンとの重り防止 */
+  body,
+  .site-footer {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
+  /* 「トップへ戻る」ボタン：小型化・右下隅に寄せる */
+  .to-top,
+  #to-top {
+    width: 40px;
+    height: 40px;
+    right: 12px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+
+  /* 表示中の半透明（.is-visible の opacity:1 より後に読み込ませて上書き） */
+  .to-top.is-visible,
+  #to-top.is-visible {
+    opacity: 0.78;
+  }
+
+  /* 見出しの不自然な改行を防止（対応ブラウザは語句単位で改行） */
+  .article-title,
+  .hero-title,
+  .section-title,
+  .article-body h2,
+  .article-body h3 {
+    overflow-wrap: break-word;
+    word-break: auto-phrase;
+  }
+
+  /* 見出しサイズをビューポート幅に収める */
+  .article-title {
+    font-size: clamp(20px, 5.8vw, 28px);
+  }
+
+  .article-body h2 {
+    font-size: clamp(18px, 5vw, 22px);
+  }
+
+  .article-body h3 {
+    font-size: clamp(17px, 4.6vw, 19px);
+  }
+
+  /* 本文の基準サイズ（既存 767px ブロックと同一基準・確実に適用） */
+  .article-body p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* タップ領域の拡大 */
+  .toc-box .toc-list a,
+  .mobile-nav-link,
+  .nav-link {
+    min-height: 44px;
+  }
+
+  /* スライダーのスナップ感をスマホで強化 */
+  .carousel-viewport {
+    scroll-snap-type: x mandatory;
   }
 }
