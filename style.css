@@ -1112,9 +1112,13 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--colour-text);
 }
 
-.speech-bubble--editor .speech-bubble-avatar {
-  background-color: var(--colour-primary-light);
-  color: var(--colour-primary);
+/* SVGキャラクターアイコン（icon-hakase.svg / icon-beginner.svg） */
+.speech-bubble-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .speech-bubble--doctor .speech-bubble-avatar {
@@ -2705,6 +2709,14 @@ body:has(> main > article.article-body) {
   border-radius: var(--radius-lg);
 }
 
+/* 2人キャラ構成（博士＋初心者）：SVGアイコンを44pxで表示 */
+.article-body .speech-bubble .speech-bubble-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background-color: var(--colour-bg-alt);
+}
+
 .article-body .speech-bubble-text {
   font-size: 16px;
   line-height: 1.8;
@@ -2784,6 +2796,223 @@ body:has(> main > article.article-body) {
 /* 吹き出し内の矢印（枠線色に合わせて位置も微調整） */
 .article-body .speech-bubble::before {
   left: 84px;
+}
+
+/* --- 5b. 3行まとめ（要点ボックス） 記事冒頭用 ---
+   試合前予想＝「注目ポイント3選」／試合後レビュー＝「3行スコア＆ハイライト」
+   として流用できる共通デザイン */
+.summary-points {
+  background-color: #fdf5f6;
+  border: 2px solid var(--colour-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
+  margin: var(--space-xl) 0;
+}
+
+.summary-points-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--colour-primary);
+  border-radius: var(--radius-pill);
+  padding: 6px 16px;
+  margin: 0 0 var(--space-md);
+}
+
+.summary-points ol {
+  counter-reset: points;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.summary-points ol li {
+  counter-increment: points;
+  position: relative;
+  padding: 2px 0 2px 44px;
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: #2b2b2b;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+.summary-points ol li::before {
+  content: counter(points);
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--colour-primary);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- 5c. 詳細データ折りたたみ（得点経路・スタッツ・スタメン表・長い補足用） --- */
+.detail-accordion {
+  border: 1px solid var(--colour-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--colour-surface);
+  margin: var(--space-lg) 0;
+  overflow: hidden;
+}
+
+.detail-accordion > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 48px;
+  padding: var(--space-sm) var(--space-lg);
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--colour-text);
+  background-color: var(--colour-bg-alt);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.detail-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 開閉が分かる矢印 */
+.detail-accordion > summary::after {
+  content: "▾";
+  margin-left: auto;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--colour-primary);
+  transition: transform var(--transition-base);
+  flex-shrink: 0;
+}
+
+.detail-accordion[open] > summary::after {
+  content: "▴";
+}
+
+.detail-accordion-body {
+  padding: var(--space-md) var(--space-lg) var(--space-lg);
+  font-size: var(--text-base);
+  line-height: 1.8;
+  color: var(--colour-text);
+}
+
+/* 折りたたみ内の表は既存の横スクロール表示に任せる */
+.detail-accordion-body table {
+  margin: 0;
+}
+
+/* --- 5d. Instagram公式埋め込み枠（レスポンシブ対応） --- */
+.insta-embed-card {
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--colour-border);
+  border-radius: var(--radius-lg);
+  background-color: #ffffff;
+  margin: var(--space-lg) 0;
+}
+
+.insta-embed-card-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--colour-primary);
+}
+
+/* 見出し帯のアイコンも必ず白（コントラスト確保） */
+.insta-embed-card-label svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.insta-embed-card-caption {
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  color: var(--colour-text-muted);
+  border-bottom: 1px solid var(--colour-border);
+}
+
+.insta-embed-card-body {
+  padding: var(--space-md);
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* 公式埋め込み表示エリア：コード未投入時は枠ごと非表示
+   （MVP／注目選手カードがテキスト紹介だけで自然に完結する） */
+.insta-embed-area:not(:has(.instagram-media, iframe)) {
+  display: none;
+}
+
+/* 埋め込み投入時：中央寄せ＆はみ出し防止 */
+.insta-embed-card-body .instagram-media {
+  max-width: 100% !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+}
+
+.insta-embed-card-body iframe {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+/* --- 5e. 赤背景パーツ内の文字色を白に確定させる（黒文字上書き対策） ---
+   `.article-body p`（詳細度 0,1,1・color #2b2b2b）が単一クラスの
+   `.summary-points-label` / `.insta-embed-card-label`（0,1,0）に勝ってしまい、
+   赤帯上の文字が黒くなる不具合の修正。`.article-body` を前置きして詳細度で上回る。 */
+.article-body .summary-points-label,
+.article-body .insta-embed-card-label {
+  color: #ffffff;
+}
+
+/* 見出し帯・ラベル内の子要素（strong / svg / 見出し）も必ず白 */
+.article-body .summary-points-label strong,
+.article-body .insta-embed-card-label strong,
+.article-body .summary-points-label svg,
+.article-body .insta-embed-card-label svg {
+  color: #ffffff;
+}
+
+.article-body .summary-points-label strong,
+.article-body .insta-embed-card-label strong {
+  background-image: none; /* strong太字マーカー（蛍光ペン）を帯内では出さない */
+}
+
+/* 将来的に赤背景パーツ内で h2〜h4 を使った場合の保険（黒文字化を防ぐ） */
+.article-body .summary-points h2,
+.article-body .summary-points h3,
+.article-body .summary-points h4,
+.article-body .insta-embed-card h2,
+.article-body .insta-embed-card h3,
+.article-body .insta-embed-card h4 {
+  color: #ffffff;
 }
 
 /* --- 6. 箇条書き：薄背景＋角丸ボックス（赤系マーカー） --- */
@@ -3686,5 +3915,40 @@ body:has(> main > article.article-body) {
   /* スライダーのスナップ感をスマホで強化 */
   .carousel-viewport {
     scroll-snap-type: x mandatory;
+  }
+
+  /* キャラ吹き出し：スマホでも文字が潰れないアイコンサイズ */
+  .article-body .speech-bubble .speech-bubble-avatar {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* 3行まとめ（要点ボックス）：スマホで余白・番号チップを調整 */
+  .summary-points {
+    padding: var(--space-md) var(--space-md) var(--space-sm);
+  }
+
+  .summary-points ol li {
+    padding-left: 38px;
+  }
+
+  .summary-points ol li::before {
+    width: 26px;
+    height: 26px;
+    font-size: 14px;
+  }
+
+  /* 詳細折りたたみ：押しやすいタップ領域を維持 */
+  .detail-accordion > summary {
+    min-height: 44px;
+  }
+
+  .detail-accordion-body {
+    padding: var(--space-sm) var(--space-md) var(--space-md);
+  }
+
+  /* Instagram埋め込みカード：横はみ出し防止 */
+  .insta-embed-card-body {
+    padding: var(--space-sm);
   }
 }

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="ラグビー博士">
+  <!-- 背景：上品な薄ネイビー -->
+  <circle cx="40" cy="40" r="40" fill="#3d5a80"/>
+
+  <!-- 白衣（肩〜胸） -->
+  <path d="M40 50c-12 0-19 7-20 16a40 40 0 0 0 40 0c-1-9-8-16-20-16z" fill="#f7fafc"/>
+  <!-- 白衣の襟の影 -->
+  <path d="M33 51l7 6 7-6c-2.2-1-4.6-1.5-7-1.5s-4.8.5-7 1.5z" fill="#dce4ec"/>
+
+  <!-- 赤いネクタイ＋ラグビーボールのワンポイント -->
+  <path d="M40 56l-2.5-3h5L40 56z" fill="#c41e3a"/>
+  <path d="M40 56l2.6 3.2-2.6 6-2.6-6L40 56z" fill="#a3162c"/>
+  <ellipse cx="40" cy="65.5" rx="1.9" ry="1.2" fill="#f7fafc" stroke="#a3162c" stroke-width="0.7"/>
+  <line x1="38.4" y1="65.5" x2="41.6" y2="65.5" stroke="#a3162c" stroke-width="0.7"/>
+
+  <!-- 首と顔 -->
+  <rect x="36" y="44" width="8" height="7" rx="3" fill="#eebb96"/>
+  <circle cx="40" cy="32" r="14" fill="#f5d0b0"/>
+
+  <!-- 髪（白髪・落ち着いたヘアスタイル） -->
+  <path d="M26 32c0-9 6-15 14-15s14 6 14 15c0 2-0.6 3-1 3-0.5-4-2-7-4-8-2 1.6-13.5 2-18.2 0.5C28.8 24 26.5 27 27 35c-0.4 0-1-1-1-3z" fill="#e8e6e1"/>
+  <path d="M26.5 30c1-8 6.5-12.5 13.5-12.5S62 22 62 30c-3-5-8-7.5-22-7.5S28 25 26.5 30z" fill="#d6d3cc"/>
+
+  <!-- 耳 -->
+  <circle cx="26" cy="33" r="2.6" fill="#f5d0b0"/>
+  <circle cx="54" cy="33" r="2.6" fill="#f5d0b0"/>
+
+  <!-- 丸眼鏡 -->
+  <circle cx="33.5" cy="33" r="5.2" fill="rgba(255,255,255,0.45)" stroke="#22344d" stroke-width="1.8"/>
+  <circle cx="46.5" cy="33" r="5.2" fill="rgba(255,255,255,0.45)" stroke="#22344d" stroke-width="1.8"/>
+  <line x1="38.7" y1="33" x2="41.3" y2="33" stroke="#22344d" stroke-width="1.8"/>
+  <line x1="28.3" y1="32" x2="24.5" y2="30.5" stroke="#22344d" stroke-width="1.6"/>
+  <line x1="51.7" y1="32" x2="55.5" y2="30.5" stroke="#22344d" stroke-width="1.6"/>
+
+  <!-- 目（知的に微笑む） -->
+  <circle cx="33.5" cy="33.5" r="1.7" fill="#22344d"/>
+  <circle cx="46.5" cy="33.5" r="1.7" fill="#22344d"/>
+
+  <!-- 眉毛 -->
+  <path d="M30 26.5q3.5-2 7-0.5" stroke="#c9c6bf" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <path d="M43 26q3.5-1.5 7 0.5" stroke="#c9c6bf" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+  <!-- 鼻とほほえみ -->
+  <path d="M40 35.5v3" stroke="#d9a87e" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M36 41q4 3 8 0" stroke="#a3705a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+  <!-- 頬の赤み -->
+  <circle cx="30" cy="38.5" r="2.2" fill="#f2b8a2" opacity="0.55"/>
+  <circle cx="50" cy="38.5" r="2.2" fill="#f2b8a2" opacity="0.55"/>
+</svg>

@@ -14,8 +14,21 @@
     ・タイトル（h1.article-title）、メタ情報（日付・読了時間）
     ・#タグ（.article-tags 内を2〜3個）
     ・目次（.toc-box のリンクと対応する各 h2 の id）
-    ・本文（下の見本パーツをコピーして使う：吹き出し3種 / リスト / 表 /
-      strong太字マーカー / バッジ / まとめボックス）
+    ・本文（下の見本パーツをコピーして使う：3行まとめ / 吹き出し2種 /
+      詳細折りたたみ / リスト / 表 / strong太字マーカー / バッジ /
+      Instagram埋め込みカード / まとめボックス）
+
+ 【見やすさ・構成ガイド（全記事共通・内容は削らない）】
+    ・文章の深さ・情報量・熱量は削らない。要約・削ぎ落としは禁止。
+    ・見やすく整える工夫だけを適用する：
+      ① 冒頭に「3行まとめ（要点ボックス .summary-points）」を必ず置く
+        （試合前＝「注目ポイント3選」／試合後＝「3行スコア＆ハイライト」）
+      ② 長すぎる段落は意味の区切りで改行し、2〜4文ずつに分ける
+      ③ 要点は箇条書き・strong太字マーカーを活用
+      ④ 博士＆初心者の掛け合い（吹き出し）を適切な区切りで配置
+      ⑤ 長大な得点経過タイムライン／全スタッツ／スタメン表のみ
+        <details class="detail-accordion"> に折りたたむ（通常の解説は折らない）
+    ・吹き出しは博士＋初心者の2人固定（編集者吹き出しは禁止）
     ・アイキャッチ画像を使う場合は .article-thumb 内のコメント位置に
       <img> を挿入
 
@@ -175,6 +188,18 @@
         この記事では、○○について××の観点から解説します。読了後には○○ができるようになります。
       </p>
 
+      <!-- ===== 3行まとめ（要点ボックス）=====
+           試合前予想なら「注目ポイント3選」、試合後レビューなら「3行スコア＆ハイライト」
+           にラベル文言を流用。3項目・各1行で簡潔に書く。 -->
+      <section class="summary-points" aria-label="この記事の3行まとめ">
+        <p class="summary-points-label">3行まとめ</p>
+        <ol>
+          <li>要点1：○○について一言でまとめる</li>
+          <li>要点2：読者が得られる具体的な情報</li>
+          <li>要点3：次のアクションまたは結論</li>
+        </ol>
+      </section>
+
       <!-- ===== 目次ボックス ===== -->
       <div class="toc-box">
         <details class="toc-details" open>
@@ -192,27 +217,16 @@
       <!-- 本文テキスト -->
       <p>ここに本文を書きます。自然な日本語で、読み手に寄り添うトーンで書いてください。一文は短めに、接続詞を使って論理的につなげます。</p>
 
-      <!-- ===== キャラクター吹き出し（3種類）===== -->
-      <!-- 編集長「ラグビー・タン」 -->
-      <div class="speech-bubble speech-bubble--editor">
-        <div class="speech-bubble-header">
-          <div class="speech-bubble-avatar">ラ</div>
-          <div>
-            <div class="speech-bubble-name">ラグビー・タン</div>
-            <div class="speech-bubble-role">編集長</div>
-          </div>
-        </div>
-        <p class="speech-bubble-text">ここには編集長からのワンポイントアドバイスや、現場の声を入れます。「現場ではこう見る」「ここがポイント」という視点で。</p>
-      </div>
-
+      <!-- ===== キャラクター吹き出し（2種類のみ・編集者吹き出しは禁止）=====
+           博士＆初心者の掛け合いを適切な区切りで配置する。内容は削らない。 -->
       <p>本文を続けます。吹き出しは適度な間隔で挟むと読みやすくなります。強調したい語句には <strong>strongタグの太字マーカー（下半分に赤の蛍光ペンが自動で付きます）</strong>を使い、1セクションに2〜3箇所までに抑えると引き締まります。</p>
       <!-- ※ 読了プログレスバー（画面最上部の赤バー）と右下の「上へ戻る」ボタンは
            script.js が記事ページで自動生成します。HTML側の追記は不要です。 -->
 
-      <!-- 解説「ラグビー博士」 -->
+      <!-- 解説「ラグビー博士」（assets/icon-hakase.svg 固定） -->
       <div class="speech-bubble speech-bubble--doctor">
         <div class="speech-bubble-header">
-          <div class="speech-bubble-avatar">博</div>
+          <div class="speech-bubble-avatar"><img src="assets/icon-hakase.svg" alt="ラグビー博士" width="44" height="44"></div>
           <div>
             <div class="speech-bubble-name">ラグビー博士</div>
             <div class="speech-bubble-role">ルール・戦術解説</div>
@@ -223,10 +237,10 @@
 
       <p>さらに本文を続けます。</p>
 
-      <!-- 初心者キャラ -->
+      <!-- 初心者キャラ（assets/icon-beginner.svg 固定） -->
       <div class="speech-bubble speech-bubble--beginner">
         <div class="speech-bubble-header">
-          <div class="speech-bubble-avatar">初</div>
+          <div class="speech-bubble-avatar"><img src="assets/icon-beginner.svg" alt="ラグビー初心者" width="44" height="44"></div>
           <div>
             <div class="speech-bubble-name">ラグビー初心者</div>
             <div class="speech-bubble-role">はじめてさん目線</div>
@@ -254,7 +268,9 @@
         <li>ステップ3：最後の仕上げ</li>
       </ol>
 
-      <!-- ===== 表（データ比較など）===== -->
+      <!-- ===== 表（データ比較など）=====
+           短い表はそのまま。得点経過タイムライン／全スタッツ／スタメン表など
+           縦に長いデータは下の detail-accordion に入れること。 -->
       <table>
         <thead>
           <tr>
@@ -282,6 +298,24 @@
         </tbody>
       </table>
 
+      <!-- ===== 詳細データ折りたたみ（長いデータは必ずこれに折りたたむ）===== -->
+      <details class="detail-accordion">
+        <summary>詳細データ（タイトルを差し替え：例「得点経過タイムライン」「両チーム全スタッツ」）</summary>
+        <div class="detail-accordion-body">
+          <!-- ここに表・タイムライン・長めの補足解説を入れる -->
+          <table>
+            <thead>
+              <tr><th>時間</th><th>チーム</th><th>得点者</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>12'</td><td>○○</td><td>選手名</td></tr>
+              <tr><td>28'</td><td>××</td><td>選手名</td></tr>
+              <tr><td>65'</td><td>○○</td><td>選手名</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
       <!-- ===== 大見出し2（サンプル） ===== -->
       <h2 id="section-2">大見出し2：表示パーツのサンプル</h2>
       <p>このセクションでは、バッジや埋め込みなどの表示パーツ例をまとめています。</p>
@@ -307,20 +341,23 @@
       <!-- ===== SNS埋め込み枠（Instagram / X）===== -->
       <h3>SNS埋め込み枠（後で公式URLを差し替え）</h3>
 
-      <!-- Instagram埋め込み枠 -->
-      <div class="sns-embed" data-platform="instagram">
-        <div class="sns-embed-header">
-          <svg class="sns-embed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          <span class="sns-embed-title">Instagram 投稿埋め込み</span>
+      <!-- 【試合前予想＝注目選手／試合後レビュー＝MVP用】通常記事で不要な場合はこのセクションごと削除 -->
+      <div class="insta-embed-card">
+        <!-- 上部ラベル：試合前予想＝「注目選手ピックアップ」／試合後レビュー＝「この試合のMVP」に差し替え -->
+        <p class="insta-embed-card-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          注目選手ピックアップ
+        </p>
+        <!-- キャプション：選手名・所属・なぜ注目／MVPなのかを1〜2行で書く -->
+        <p class="insta-embed-card-caption">選手名（所属チーム）のハイライト投稿。○○のプレーは必見です。</p>
+        <div class="insta-embed-card-body">
+          <div class="insta-embed-area">
+            <!-- Instagram公式の「埋め込み」コード（blockquote〜script）をここに貼り付けると自動で枠が表示されます -->
+          </div>
         </div>
-        <div class="sns-embed-placeholder">
-          <p>ここにInstagramの埋め込みコードを貼り付けてください</p>
-          <p><code>&lt;blockquote class="instagram-media"&gt;...&lt;/blockquote&gt;</code></p>
-          <p><code>&lt;script async src="//www.instagram.com/embed.js"&gt;&lt;/script&gt;</code></p>
-          <p style="margin-top: var(--space-md); font-size: var(--text-xs); color: var(--colour-text-subtle);">※ 公式アカウントの投稿URLをコピーし、Instagramの埋め込みコード生成ツールで取得したコードに差し替えてください</p>
-        </div>
-        <div class="sns-embed-content" aria-label="Instagram埋め込みコンテンツ"></div>
       </div>
+      <!-- ※ embed.js は実際に埋め込みを使う記事の末尾だけで読み込むこと
+           （通常記事で読み込むとページの表示速度が落ちます。詳細はファイル末尾の script エリアのコメント参照） -->
 
       <!-- X（Twitter）埋め込み枠 -->
       <div class="sns-embed" data-platform="x">
@@ -471,6 +508,9 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <!-- ※ Instagram埋め込みカードを実際に使う記事のみ、下の1行を有効化（コメントを外して使用）：
+       <script async src="//www.instagram.com/embed.js"></script>
+       通常記事では読み込まない（表示速度を落とさないため）。 -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
