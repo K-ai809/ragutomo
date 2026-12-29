@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="light">
   <meta name="format-detection" content="telephone=no">
-  <meta name="description" content="ラグ友の記事一覧ページ｜初心者マナー・観戦グルメ・注目選手・大学ラグビー・リーグワン考察など、全14記事をカテゴリ別・キーワードで探せます。">
+  <meta name="description" content="ラグ友の記事一覧ページ｜初心者マナー・観戦グルメ・注目選手・大学ラグビー・リーグワン考察など、全17記事をカテゴリ別・キーワードで探せます。">
   <title>ラグ友 記事一覧｜ラグ友</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,7 +85,7 @@
     }
   </style>
   <meta property="og:title" content="ラグ友 記事一覧｜ラグ友">
-  <meta property="og:description" content="ラグ友の記事一覧ページ｜初心者マナー・観戦グルメ・注目選手・大学ラグビー・リーグワン考察など、全14記事をカテゴリ別・キーワードで探せます。">
+  <meta property="og:description" content="ラグ友の記事一覧ページ｜初心者マナー・観戦グルメ・注目選手・大学ラグビー・リーグワン考察など、全17記事をカテゴリ別・キーワードで探せます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ragutomo.vercel.app/articles.html">
   <meta property="og:site_name" content="ラグ友">
@@ -190,15 +190,38 @@
             <button class="category-btn" data-category="player" aria-pressed="false">選手・大学</button>
             <button class="category-btn" data-category="analysis" aria-pressed="false">考察</button>
             <button class="category-btn" data-category="report" aria-pressed="false">試合レポート</button>
+            <button class="category-btn" data-category="highschool" aria-pressed="false">高校ラグビー</button>
           </div>
           <div class="articles-search">
             <input type="search" id="article-search" class="glossary-search-input" placeholder="タイトル・タグで検索（例：マナー、リーグワン）" aria-label="記事をタイトルやタグで検索">
           </div>
-          <p class="articles-count" id="articles-count" role="status" aria-live="polite">全16件中 <strong>16</strong>件を表示</p>
+          <p class="articles-count" id="articles-count" role="status" aria-live="polite">全17件中 <strong>17</strong>件を表示</p>
         </div>
 
-        <!-- 記事グリッド（全16記事） -->
+        <!-- 記事グリッド（全17記事） -->
         <div class="articles-grid" id="articles-grid">
+
+          <!-- 0（最新） -->
+          <article class="article-card" data-category="report highschool" role="listitem">
+            <div class="article-thumb" data-category="japan">
+              <span class="article-thumb-badge">高校ラグビー</span>
+              <span class="article-thumb-catch">最多得点記録が塗り替わった</span>
+            </div>
+            <div class="article-card-content">
+              <span class="article-card-category">試合レポート</span>
+              <h3 class="article-card-title"><a href="article-17-chisuikan-yonago.html">183-0！大会最多得点記録更新！石見智翠館×米子工 1回戦レビュー</a></h3>
+              <p class="article-card-excerpt">花園で歴史が塗り替わった。智翠館の連携とスキル、最後まで走り切った米子工への拍手、あえて選んだ個人的MVP・原廽遼選手と大会制度への考察まで。</p>
+              <ul class="article-tags">
+                <li><a href="#" class="article-tag">#高校ラグビー</a></li>
+                <li><a href="#" class="article-tag">#花園</a></li>
+                <li><a href="#" class="article-tag">#試合レポート</a></li>
+              </ul>
+              <div class="article-card-meta">
+                <time datetime="2026-12-27">2026.12.27</time>
+                <span>8分で読める</span>
+              </div>
+            </div>
+          </article>
 
           <!-- 1 -->
           <article class="article-card" data-category="report" role="listitem">
@@ -355,7 +378,7 @@
           </article>
 
           <!-- 6 -->
-          <article class="article-card" data-category="player" role="listitem">
+          <article class="article-card" data-category="player highschool" role="listitem">
             <div class="article-thumb" data-category="player">
               <span class="article-thumb-badge">選手・大学</span>
               <span class="article-thumb-catch">あの怪物、今どこに？</span>
@@ -639,7 +662,7 @@
 
         cards.forEach(function (card) {
           var text = card.textContent.toLowerCase();
-          var matchCat = (cat === 'all' || card.dataset.category === cat);
+          var matchCat = (cat === 'all' || (card.dataset.category || '').split(/\s+/).indexOf(cat) !== -1);
           var matchKw = (q === '' || text.indexOf(q) !== -1);
           var show = matchCat && matchKw;
           card.hidden = !show;

@@ -51,6 +51,14 @@
 2. `articles.html` — 記事一覧の先頭に新記事を追加
 3. `sitemap.xml` — 末尾に新記事のURL（`<url>` エントリ）を追加
 
+## 3b. 記事カードのカテゴリ（data-category）一覧
+
+- カテゴリは `data-category="..."` で指定する。現在の値とボタン表記:
+  - `beginner`＝初心者 / `watch`＝観戦・グルメ / `player`＝選手・大学 / `analysis`＝考察 / `report`＝試合レポート / `highschool`＝高校ラグビー
+- 1つの記事カードは**スペース区切りで複数カテゴリを持てる**（例: `data-category="player highschool"`）。絞り込みJS（script.js の `initCategoryFilter` と articles.html のインライン絞り込み）はスペース区切り対応済み。
+- カテゴリを新設するときは、`articles.html` と `index.html` の両方の `.category-filter` にボタンを追加すること（`.category-filter` は `flex-wrap: wrap` 済みなので折り返しは自動）。
+- タグバッジ（`#高校ラグビー` など）は日本語ラベルの `article-tag` で表示し、カテゴリ値（英語）とは独立して自由に付けてよい。
+
 ## 4. ツールの使い方
 
 - `Artifact` や `Skill` は使わない。通常のファイル編集ツール（Read / Write / Edit）で直接更新すること。

@@ -250,8 +250,9 @@
 
         // カード表示/非表示
         cards.forEach(card => {
-          const cardCategory = card.dataset.category;
-          if (category === 'all' || cardCategory === category) {
+          // data-category はスペース区切りで複数カテゴリを持てる（例: "player highschool"）
+          const cardCategories = (card.dataset.category || '').split(/\s+/);
+          if (category === 'all' || cardCategories.indexOf(category) !== -1) {
             card.style.display = '';
             card.hidden = false;
           } else {
